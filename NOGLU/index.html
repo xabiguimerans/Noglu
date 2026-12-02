@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOGLU | Sin gluten en Vigo</title>
+<meta name="theme-color" content="#ffa733">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NOGLU">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#f2f5f3;--surface:#fff;--ink:#16201b;--muted:#5d6b64;--line:#d9e0dc;--chip:#e8eeea;--warn:#fff4d6;--warnink:#6b4e00;
+--mer:#1f8a4c;--fro:#1d4e9e;--gad:#c98a00;--alc:#d71920;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121816;--surface:#1b2420;--ink:#e9f0ec;--muted:#9fb0a7;--line:#2e3b35;--chip:#24312b;--warn:#3a3014;--warnink:#f0d98a;--mer:#47b779;--fro:#6e9bea;--gad:#e8b23a;--alc:#f0646a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121816;--surface:#1b2420;--ink:#e9f0ec;--muted:#9fb0a7;--line:#2e3b35;--chip:#24312b;--warn:#3a3014;--warnink:#f0d98a;--mer:#47b779;--fro:#6e9bea;--gad:#e8b23a;--alc:#f0646a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 20px;max-width:62ch}
+.note{background:var(--warn);color:var(--warnink);border-radius:10px;padding:10px 14px;font-size:.9rem;margin:0 0 22px}
+.stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
+.store{--c:var(--ink);text-align:left;background:var(--surface);border:2px solid var(--line);border-top:8px solid var(--c);border-radius:10px;padding:10px 14px 12px;cursor:pointer;color:var(--ink);font:inherit}
+.store b{display:block;font-size:1.15rem}
+.store span{font-size:.85rem;color:var(--muted)}
+.store[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.store[aria-pressed="true"] span{color:#ffffffd9}
+.store:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--fro);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+input,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 12px;min-width:0}
+input{flex:1 1 200px}
+.grp{margin-bottom:26px}
+.gh{display:flex;align-items:baseline;gap:10px;border-bottom:3px solid var(--c);padding-bottom:6px;margin-bottom:4px}
+.gh h2{margin:0;font-size:1.4rem;color:var(--c)}
+.gh small{color:var(--muted)}
+.row{display:grid;grid-template-columns:1fr 84px 88px;gap:2px 12px;padding:10px 2px;border-bottom:1px solid var(--line);align-items:baseline}
+.nm{font-weight:500}
+.meta{grid-column:1/-1;font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
+.q{color:var(--muted);text-align:right;font-size:.9rem}
+.p{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.p.none{color:var(--muted);font-weight:400;font-size:.85rem}
+.tag{background:var(--chip);border-radius:20px;padding:0 9px}
+.empty{padding:30px 0;color:var(--muted)}
+footer{color:var(--muted);font-size:.82rem;margin-top:30px}
+@media (min-width:700px){.row{grid-template-columns:1fr 130px 90px 96px;}.meta{grid-column:1}.q{grid-row:1;grid-column:2}.p{grid-row:1;grid-column:3}.d{grid-row:1;grid-column:4;text-align:right;color:var(--muted);font-size:.82rem}}
+@media (max-width:699px){.d{display:none}}
+.near{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.near h2{margin:0 0 4px;font-size:1.25rem}
+.near p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.cp{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cp input{flex:0 1 180px;letter-spacing:.08em}
+.cp button,.more{font:inherit;font-weight:700;color:#fff;background:var(--ink);border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+.more{background:var(--chip);color:var(--ink);margin-top:10px}
+.cp button:focus-visible,.more:focus-visible,summary:focus-visible,.go:focus-visible{outline:3px solid var(--fro);outline-offset:2px}
+.loc{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);border-left:6px solid var(--c)}
+.loc b{color:var(--c)}
+.loc .go{color:var(--fro);font-weight:700;text-decoration:none;align-self:center;grid-row:1/3;grid-column:2}
+.loc small{color:var(--muted);grid-column:1}
+.msg{color:var(--muted);margin:0 0 8px}
+.msg.bad{color:var(--warnink);background:var(--warn);border-radius:8px;padding:8px 12px}
+.badge{background:var(--chip);border-radius:20px;padding:0 9px;margin-left:6px;font-size:.78rem;color:var(--ink)}
+.badge.ok{background:var(--mer);color:#fff}
+details{margin-top:14px}
+summary{cursor:pointer;font-weight:700}
+.cpl{display:grid;grid-template-columns:70px 1fr;gap:4px 12px;margin-top:10px;font-size:.88rem}
+.cpl b{font-variant-numeric:tabular-nums}
+.cpl span{color:var(--muted)}
+.cmp{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.cmp h2{margin:0 0 4px;font-size:1.25rem}
+.cmp>p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.cmpt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cmpt input{flex:1 1 220px}
+.ci{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);border-left:6px solid var(--c)}
+.ci b{color:var(--c)}
+.ci .pr{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.ci .pk{text-align:right;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.ci small{color:var(--muted)}
+.best{background:var(--mer);color:#fff;border-radius:20px;padding:0 9px;font-size:.78rem;margin-left:6px;white-space:nowrap}
+.home{display:none;min-height:100dvh;background:#ffa733;color:#064d1f;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:28px 18px;text-align:center}
+.home h1{color:#064d1f;font-size:clamp(3.6rem,17vw,8.5rem);margin:0;line-height:1;letter-spacing:-.03em}
+.home h1 .logo-h1{height:.8em;width:auto;vertical-align:-.06em;margin-left:.12em;border-radius:18%}
+.home p{margin:0;font-weight:500;color:#064d1f}
+.home nav{display:grid;gap:12px;width:min(420px,100%)}
+.opt{display:block;background:#064d1f;color:#fff;font-weight:800;font-size:1.3rem;text-decoration:none;border-radius:14px;padding:18px 20px}
+.opt:focus-visible,.brand:focus-visible,.sw a:focus-visible{outline:3px solid var(--fro);outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.brand{font-weight:800;font-size:clamp(1.6rem,5vw,2.2rem);letter-spacing:-.02em;color:#064d1f;background:#ffa733;padding:2px 14px;border-radius:10px;text-decoration:none;line-height:1.3}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw a{color:var(--ink);background:var(--chip);border-radius:20px;padding:6px 14px;text-decoration:none;font-weight:500}
+.sw a[aria-current="page"]{background:var(--ink);color:var(--bg);font-weight:700}
+.view{display:none}
+body[data-v="inicio"] .home{display:flex}
+body[data-v="inicio"] .wrap{display:none}
+body[data-v="cerca"] #v-cerca,body[data-v="productos"] #v-prod,body[data-v="productos"] #v-prod2,body[data-v="valoracion"] #v-val,body[data-v="nosotros"] #v-nos{display:block}
+.face{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.face h2{margin:0 0 4px;font-size:1.25rem}
+.face>p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.face .tools{margin-bottom:8px}
+.fl{border-left:6px solid var(--c);padding-left:12px;margin:16px 0 0}
+.fl h3{margin:0;color:var(--c);font-size:1.1rem}
+.fl small{color:var(--muted)}
+.fr{display:grid;grid-template-columns:150px 1fr;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.fr span{color:var(--muted)}
+@media (max-width:560px){.fr{grid-template-columns:1fr}}
+
+.cartbtn{font:inherit;font-weight:700;color:var(--bg);background:var(--ink);border:0;border-radius:20px;padding:6px 14px;cursor:pointer}
+.cartbtn span{background:#ffa733;color:#064d1f;border-radius:20px;padding:0 8px;margin-left:6px;font-size:.85rem}
+.add{font:inherit;font-size:.82rem;font-weight:700;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:20px;padding:2px 12px;cursor:pointer;margin-left:auto}
+.add[aria-pressed="true"]{background:var(--mer);border-color:var(--mer);color:#fff}
+.ci .add{grid-column:1/-1;justify-self:start;margin:4px 0 0}
+.cartbtn:focus-visible,.add:focus-visible,.ck button:focus-visible,.dr button:focus-visible,.lnk:focus-visible{outline:3px solid var(--fro);outline-offset:2px}
+.ck{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);color:var(--ink);border-top:3px solid #ffa733;box-shadow:0 -6px 24px #0003;padding:16px 18px calc(16px + env(safe-area-inset-bottom,0px))}
+.ck[hidden],.dr[hidden],.sh[hidden],.toast[hidden]{display:none}
+.ck div{max-width:980px;margin:0 auto}
+.ck h2{margin:0 0 4px;font-size:1.1rem}
+.ck p{margin:0 0 12px;font-size:.92rem;color:var(--muted);max-width:75ch}
+.ckb{display:flex;gap:10px;flex-wrap:wrap}
+.ckb button{font:inherit;font-weight:700;border-radius:8px;padding:10px 20px;cursor:pointer;border:2px solid var(--ink)}
+.ckb .ya{background:var(--ink);color:var(--bg)}
+.ckb .no{background:transparent;color:var(--ink)}
+.sh{position:fixed;inset:0;z-index:60;background:#0006}
+.dr{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(420px,100%);background:var(--surface);color:var(--ink);box-shadow:-6px 0 24px #0004;display:flex;flex-direction:column;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+.dr header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.dr h2{margin:0;font-size:1.3rem}
+.dr button{font:inherit;cursor:pointer}
+.x{background:var(--chip);color:var(--ink);border:0;border-radius:8px;padding:6px 12px;font-weight:700}
+.cl{flex:1;overflow-y:auto}
+.cg{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);border-left:6px solid var(--c)}
+.cg b{color:var(--c)}
+.cg small{color:var(--muted)}
+.cg .pr{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.rm{background:none;border:0;color:var(--fro);font-weight:700;padding:0;justify-self:end}
+.tot{display:flex;justify-content:space-between;font-weight:800;padding:12px 0 4px}
+.clr{background:var(--chip);color:var(--ink);border:0;border-radius:8px;padding:9px 16px;font-weight:700}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 16px;max-width:min(520px,92vw);font-size:.92rem;box-shadow:0 6px 24px #0004}
+.lnk{font:inherit;color:var(--fro);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+
+.abt>section{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.abt h2{margin:0 0 6px;font-size:1.25rem}
+.abt p{margin:0 0 10px;max-width:70ch}
+.abt p:last-child{margin-bottom:0}
+.mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:0 0 22px}
+.abt .mv>section{background:#064d1f;color:#fff;border:0;border-radius:12px;padding:18px;margin:0}
+.abt .mv h2{color:#ffa733}
+.abt .mv p{margin:0}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.val{background:var(--bg);border:1px solid var(--line);border-top:6px solid #ffa733;border-radius:10px;padding:12px 14px}
+.val h3{margin:0 0 4px;font-size:1.05rem}
+.val p{margin:0;color:var(--muted);font-size:.92rem}
+.abt a{color:var(--fro);font-weight:700}
+
+html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+button,.sw a,.opt,.brand{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.view{animation:vin .22s ease-out}
+@keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.view{animation:none}}
+.ic{display:none}
+.inst{font:inherit;font-weight:800;background:none;color:#064d1f;border:2px solid #064d1f;border-radius:14px;padding:12px 20px;cursor:pointer}
+.ioshint{font-size:.9rem;max-width:34ch}
+@media (max-width:720px),(display-mode:standalone){
+.wrap{padding:0 18px calc(92px + env(safe-area-inset-bottom,0px))}
+.top{position:sticky;top:0;z-index:30;background:var(--bg);flex-wrap:nowrap;margin:calc(-1*env(safe-area-inset-top,0px)) -18px 14px;padding:calc(10px + env(safe-area-inset-top,0px)) 18px 10px}
+.sw{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--surface);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+.sw a{display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border-radius:12px;padding:4px 2px;font-size:.72rem;font-weight:500;color:var(--muted);text-align:center;line-height:1.15}
+.sw a[aria-current="page"]{background:none;color:var(--ink);font-weight:700}
+.ic{display:flex;align-items:center;justify-content:center;width:54px;height:30px;border-radius:15px}
+.sw a[aria-current="page"] .ic{background:#ffa733;color:#064d1f}
+.toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
+</style>
+</head>
+<body>
+<main class="home" id="v-home"><h1>NOGLU<img class="logo-h1" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAG8CAYAAAClsBDfAABK7ElEQVR42u3dd3xlZ30n/s9z+rlFvUtTNNXTm8vYxjZgSgglYU0IAWJ+BBNCWDYJKUtJsmZ/QAosYUlYnNAhQLJJ7BAMBDDGNrbxFE/1eKqmqnfpltPPs39oMDYucySdGV1Jn/frxT+JJd0599zzuU/7foX85g4JIiKiBU7hJSAiIgYeERERA4+IiIiBR0RExMAjIiJi4BERETHwiIiIGHhEREQMPCIiYuAREREx8IiIiBh4REREDDwiIiIGHhEREQOPiIiIgUdERMTAIyIiYuAREREDj4iIiIFHRETEwCMiImLgERERMfCIiIgYeERERAw8IiIiBh4REREDj4iIGHhEREQMPCIiIgYeERERA4+IiIiBR0RExMAjIiJi4BERETHwiIiIGHhERMTAIyIiYuAREREx8IiIiBh4REREDDwiIiIGHhEREQOPiIiIgUdERMTAIyIiBh4REREDj4iIiIFHRETEwCMiImLgERERMfCIiIgYeERERAw8IiIiBh4RETHwiIiIGHhEREQMPCIiIgYeERERA4+IiIiBR0RExMAjIiJi4BERETHwiIiIgUdERMTAIyIiYuAREREx8IiIiOaKxktAdHmNejEulGMUAwlLFWjLKGiyFKiC14aIgUc0zxUDie/0+PjXcx6emIjgxRKRnJpSMRRgVV7FazoMvGm5iVqDEy1EV4KQ39wheRmI0hHGwA/6PNx5yMET4yGiF/h0CQCNloI/32TjbSssGBzyETHwiCpdLIGecoTPnnDx+VMuJoLkHytTFXhNu44PbszgqioNGgd8RJcFpzSJUnB8MsRfHSnjX875CKf5FdKLJO654GPYjfHBjRnc0KTDUDjaI0obv0sSzdKpQoQ/P1jGP5+dftg9fYT40GCIDx8u45HBYMa/h4gYeESXRU85wvv3FXFvt494lr9LAvjpUIiPHC7jyfGQF5eIgUdUGUqhxEcPO/hObzDrsHt66D06FOJDB0qY8DnMI2LgEc0xCeBLXS7uueAhTjmXYgD39wf48OESpGToETHwiObQ3uEAX+5yMXqZRmGhBL54ysP3egJebCIGHtHcmPAlvtjl4thkdFn/jhtJfPRIGYNuzItOxMAjurIiCfyo38ePBwIElzmHJIATkxG+1OUiiDm1ScTAI7qCBpwY9/b4OFu6MqOuQiBxb4+PoxMRLz4RA4/oyo3uHh8NcX9/gCu1l0QCODYR4bs9PtyIozwiBh7RFTDux/huj49+58quqU0GEg8MBOgqcJRHNBssLbbISAl4YyHGTvko9ATwJiIICGgZgVybjpqVBrLNOgS/Cj1rpHW+NDWdORfjrH2jIfaMhLiqWmNbISIGHl1K6Mbo3VXGwD4HYVlCRhLy4mBFCGDshI++XWXUr7fQfkMGZrXKi3ZRFAPf6fEwNEc7JicCiQcHAry81UB7ht9GiBh49LyCcowTd09g/JT/vCM/GUr4BYm+XWUUewOsfE0Vss28RQDAiyX+77m5Gd39zEODAc6XIgYe0Qzxk7NIwu74v44/b9g9l8KFAKe/NwmPuwMBAI8NBTg+ObfXorscY/dwyM0rRAw8es6RWyzR82gZE6enX7Fj8myAcz8qIvJ48PkbZ72KeB339fsoBAw8IgYePUuxP8TQIWfGPz/0hIv+x52n1voWowlf4gd9lVHia/dIiD6HX0CIGHj0LKNHPYTOLEYEMdD3WBnjXd6ivYY/HQ4qprzXuC/x02G2DiJi4NEzsyqSKPYGiGfZTdQvxOh5tAxndHGu532/16+o13Nfn8+bm4iBR08XeRKRJzHbrYVSAoXuAH27y4gW2fpRKKcOfVeSRwYD1tYkYuDRM4IqQmolsOJAYuRJF6NHXSymFm2nJiP0V1i3ghFf4uAYpzWJGHj0FM0WUI30ynL4kzH69zko9QXAIgm9/aMR/AqcyX2gn33yiBh49PM3VxOw6lSIFAumFM4HGDzgICgvjp2Ch8bCy94GaCYeHuIIj4iBR89Qu9qAaqT3NssYGDrsYuSYB7nAD0CHscTRyRBBBc7h7h3lOh4RA4+eoXqZgXxHuuXBQkei96cllAYW9ihjxJMYcCUqMVdGPImeMs/jETHw6CmarWDJzVmoVrol9p3hCGfvKyLyF+4o40I5RimszH+flMCxSZZ9I2Lg0TPk2g0sf1ku9d87edbHhQeKC/a6dZcilCs18ACcZOARMfDomYQCNG/PoGGDle5DNwb69jgYPbEwq7D0uzGcCl6nPFNi4BEx8Og5Q2/pS7PINKbb4y4OJM7/qAhndOGt5/U7MZwKzpQz7IBOxMCj52bVqOi4OQc9l+7b7oxE6Hm4vKCOKkhMbQzxKniE1+fE4EZNIgYePdcoTxWoWWGgcbOV6oH0OJQYO+lh+IiLeIGUHvMiiYlAIqzgf85EAJTZG4+IgUfPTc8qaNpiI79Eh0hx46ZfiDG430Ghd2FUYSmFsqLX74CpOp/jPo8mEDHw6HllGjW0XG3DrEl3Pa80EGJgrwNvAeweLIey4juLR3KqVx8RMfDoeQgFqF1lomFTulObMgJGjnkYedKbdUuiOQ+8CKj0Ru+RBCbZ/ZyIgUeXeON1gY4bM8i26an+3jiQuPBQEeV5XoXFi2TFl+6KJdfwiBh4lIhqKljxyzlodrpVWEJHous7BUTe/F1fCiRQ6YNUKVHRu0iJGHhUUbJNOpa/Ip/q1CYAFHsDnPtxcd7u2oxiibjC81oCFdnJgYiBRxWraYuFhk0mRMp3Q/8eB8PztGFsfPF/lR14EhzgETHwaBqEItB+Yxb5pUa6D+QI6Hm4jGLPPGxWKvkyiRh4tCBZNRrar8+kflTBGQnR+1h53h1VEAIQ8+EDLHjvEjHwaJqjPKB6uYHm7RYUPd2jCuOnPAwddOfVUQVNCKgVHiYCAjoDj4iBR9OnmgKNm2zUrkp3ajN0JQYPOpg448+fwFMAtcI/HYoATJWJR8TAoxmxalW07LCRaUy3S7ozHKH/cQfu6PyY2jQVAV1UdpgIABmNgUfEwKMZq15honGLBS3lLuljJzwMHXbmRZd0SwUMtbJfoyqAHAOPiIFHsxg5KEDLDhs1q4xUC0zLGOjbfXFqs8IzL6MJWBW+I0QVQDUX8YgYeDQ7mq2g46Ys7JSnNoNSjAsPFuGOVfbUZlYTsNRKDzyBGoMfYSIGHs3+od+sY+lLslDNtKuwhDj34yKiCq7CYqsCVXpl79TM6UCeIzwiBh6lo26NibbrM6n/3pEnXfTvLlfuB0MAdYaAUcHTms2WAm7SJGLgUUqEKtB6TQY1q9KvwtK7q4yJs5V7VKHZVmBV8MaV5VmVNygRA4/SpGcVLHtJDkZVureLX4hx4YEi/GJlruc1WQJ2BQ+hlmb58SVi4FHqMk0aOm5MeT1PTq3n9T5WrsijCkuyasWecxMA1lZzhEfEwKP0bxRdoO4qE/XrTCgphkDkS4w86WHshAdZYaX/OzIKshV8zm1tFQOPiIFHl4VZraJ5u41Ms5ZqZWV3NEL/PgflobCizue1WArqDVGRRaTzuuAaHhEDjy6nXLuOlu029JTXjwrnAwzsdxG60+tCN+LFeGI8xOlChFLKxalNVWBVlQqtAj8lG2vSn271IonzpQgHRkPsHg5wYDTEhVIMP2YTIloYNF4CmtY3JFWgfoOFYl+Agf0OZEr7TeJQYuiQi1ybhsZNduJmtIVA4u9Pujg0FiKvC6zKq9jZoOOGRg1LsuqsR2eba1QYikBQYQ/9Gxv1Wf8OCWDYjbF7OMSjwwGOTkQY82OUQyCSU5VcMppAiy3wokYdr19ioi3D78jEwKPFdNNYAktuzqJwIUBpIEzt94ZOjPM/LqFqiQGrLtl0XXtGxfZaDd/u9tHnxHhoIMD/Peej0RK4pUnH21aa2FKjQZvhebqtdToMBShV2HtwS/PMA08COFeK8JUuF9/r9dFTligEEm4kn3NGWRXAj/oC/J8TLv7gKgtvW2lBZyM+moeE/OYOzlfQjBR7fBz6whhknO7vrV5mYMPbaiASPlT9WOK9u4v4xlkP/tNeiwBgawK/0mHgzzZmsHIGmzzcSGLTvWM4X4or5rpbKtB7W/2MNtSM+zH+8gkHn+9yUQolpjtwzagCb1tp4iNbssixygvNM+qdb2i7k5eBZsKoUqFoAhPn0i0G7U1EEKpA1ZJkxatVIbCtTsOP+wL0u898IUEMPDEe4aunPTiRxOq8CltNXqFEUwQeHw3xxHjlnBW8vlHHHausxP99JIFhL8ZXT7t4y8MF3NcfwI9n9pYFEjg2EcGLJa6p19mPjxh4tHhkW3Q4QyHckXQDodQfINuiwarTEoVela5geU7Ff/b6cKLnGgUCPxkM8eBAgHpTQaOlIKMl24HphBLf6q6cijDvWGnhRU3JpjQLgcTDgwH+/GAJ/3DKxUQw+7/vx8CFUoz2jIKrqjWWNyMGHi0OiiJg1aso9AQIiulN+8UR4I1HyC/RE+8IXZFTEAN4dCjA8x3p63clfjIUoBhItNoK6kwFl5o5rTcFvnDqmdOlc8VWBT60KYMllziSIAH0lCN89bSLvzziYPdIiDQ3sU4GEn4MXFuvod7kRhZi4NFiIKZaCSm6QLEnSLViSlCWQCyRa9OhGpceRgghsLlWw+lihCMTzz/iLIfA4fEIXYUITZaC9ozygptacrqCRwYDdBXnPvG212l452r7kl0SnhgL8VdHHHz5tIce5/K87kE3xqZaFeuqVaiCwzyaB1/QeQlo1jeRJlC3xkT9hnSrsMSBxMhRD6PHk1dhyesC71uXwbbaFx4BlUKJH/YFeP/+Ev7lvPeCox8B4Dc6zYq41re26qi6RNjd3+/j9/YW8U/nPIxdxpJtk4HE/f0BJgLueyMGHi0iekZB8/YM8h16qr/XL8bof7yMYm/yxacNNRp+f10GdZcYFYZyakPLB/aX8eljDmL5/A/ul7UYaLXndhRTZ0ydh3u+gtaxlPjmWRfv3lXEo0MhgiswIH1oMMCYF/MDQAw8WkQEkG3S0HK1DbM6xdvqYoHpgX1u4jVCXQFe2Wbg9hXWJdfnJKam5v7HwRL+9EAZ4fOEXo2h4LXtczvKu65Bx4qc+pz/pkhKfP6Ui/++r4yzpfiKVWi7UIqv6N8jYuBRxYRe/XoT9eusVKc2IYHBgw5GpjG1WWsIvHWFiVuadSQ5zufHwN8ed/CBfSUUnmOKTlOANy43Yc9R+UpDAV7aoqPjOTbwOJHE5066+OhhBwPulR1tSUyNkll9jBh4tPgyTxHouCmLfEe6RXxkDHQ/WESxP3lll43VGn5rhYmlGSXR8QM/Br582sNfPFHG0C8EhwCwKq/i1hZjTq7rxhoN19Zrz+rAXgwkvn7axcefdNDvzs3U4pkiA48YeLRI6VkFS2/NwUi5fY03GePcfUX4Cac2hQBe3WHijcvNxIWWJwOJr5x2cddJ51mhV28K/OoS45KbRtJmqQI3NelYX/PMLxFuJHH3BQ+fOOqguzx362j9Dqc0iYFHi1jVEgNLbslCSTkcJs746HmkhDjhobKsJvDOVRZuatITF5Ie9iS+eMrD1894mHza9KahCOxsnCpMfSWtyCl4Vfuzd2d+r9fHx484ODPHxyUmAwnJyCMGHi1mjZstNG2xUv+9g/sdDD/hJv7vl2ZVfHCjjRYr+e3e68T4zAkH3+72nrHbcVl2avNKk3VlPjq2KvDSFh3X1j9z9+ujQwE+fLCME4W5L3nmxxLMO2Lg0aKm6gJtOzOoWpruUYXQleh9bHpHFa6u1/GxbZlplcE6X4rxPw+XsXs4eMYo75VtBq5v0HAlGgYsySp4+0rrGYWiT0xG+N3dRRydrIz6nooAwHPnxMCjxc6q09B+Yzb1hrHlwRA9j5YRJqwiogrg15ZZePvK6R0tOFeM8a5dRQw87e90ZBS8pXNqM8zlpCvAu1ZZWF/98ynUMU/i9/YUcWyicopZ26pg3hEDj0goQPVyAy1X2xAp7mGRMTB+yptqQptwi6CuAH+6KYMttcnX4CSAk4UIb3t0EuWL64ZCAK9pN/CaDgPWZaqcLAC8qFHDu9b8/CyhF0n8z8MlPDocVtQMYrWucIhHDDwiAFBNgYZNFmpXmYk7mScRuhJDB11MnPUT9+RrslTcuTkzrfU8YKrTwl8eKcO5eA5QVQT+eH0G1zdcng0sq/Iq/v66/FONVv1Y4htnPdxzwYcbVdaCWbOtMO6IgUf0M5l6Dc3b7alO5ik+HUuDIQYed+AlnOJTBXDDxX5y+Wkcjg8l8JXTHr7d7T9Vd7PFVvCxbRlsqEn3+EVnTsEndmSwLDf1e2MJ7BkJ8YVTLvqdyivjtTSrgA3QiYFH9DMCqFlpoGmrnajzQWISGD3hY+iwgzhhEeMaQ+DXl5t4aYsObRqfgEE3xl0nHBwe+/nh9+11Oj6xPYvNKYVeZ07B+zdk8JKnHXDvLUf4UpeLA2NhRW6GXJFTOcIjBh7RM242TaBpm42aVWaqo7w4kOjf42DibPImrSvzKu5YZWFNPnlQxRLYPxbha6ddDD7tUPpLmg18ZGsGOxu0Wf2z1lSp+JP1Nm5basC8OGRyIol7e3x8p9u/IsWgpyunCY7wiIFH9FyMrIKlL87CTLkKi1+Ice5HyauwqAK4qVnHWzst1E5jxFkOJe654OPH/QHCi39KCOClLQb+YlsWr+0wYEzzU6UK4Oo6DR/ZksEbl1vI68rPBq84MRnhsydcjPqVedCtM6egWmfaEQOP6DllGjSsfG0+1Q0sAFAaCHH6u5OJd23aqsAdF6uwTGeE0ufE+FKXi9PFn68b6orAdQ06/ubqLD64MfmmGFMB3r7SxJduyOGX203knrauGMTA3xx1KuJw+fPZUK0944wgEQOP6OkEULvKRNv1mXR/rwRGjnoY2Ock/pFqQ+Dj27NoNMV0/gweGAhwb7f31K7Nn43UOjIqPrAxg/tfXo3fv8pGgymgiqnD2T/7nyqAal3gzctNPPzKanzm2jzWVGnQf+HTeH+/h38+61V0YebNtSqyHOHRfHn0yG/uYFEgmhNBMcKxf53A5Lkg1dJUZrWCtb9Wg3y7nnit8O7zHt7xWPGps3ZJdGQU3HNLFTa/wLk+L5Y4NBbiVCHGZCCRUYHlORWbalTUvMDc54gX45YfjONkoXKbq1bpAl+5IY9XtRvctEIc4RG9EC2rYsnNWVi16a/ndT9UgjeN0luvX2LgjpXms0ZZL6S7HOPvjjsIX2AIFsVTBazbbQUrcgqWZNWLRaDF82Z8JIHPHHcqOuwAYF21io4Mz+DRPHrm8BLQnE0vCCDfbqBlh43uh0sInXSGeTIGJs/7GNjvoG1nBlqC9TQhBN63PoOjkxF+2Je8Rue/nvPwlk4TtzQ/s0+eBHBkPMS3Lvi4v9/H8cloaoSnCazIqbipScevLjGws/HZXRwOj4X42mmvst87AFtrNbRl+J2Z5g/1zje03cnLQHM2xaAJGFUq/IkYzkiY2tRmHAJBIYZVp8KuVyHEpcchGU2gzVawZyTEiJfshQQSOFuMcdsy8xnNWR8eDPDRww6+ctrF2VKMcjQ1cnOjqU0vu0dCHBqLUG8IrHtarUw3kvirIw4eHgoQVfBiQ40h8OZOC9c36jySQPPnecNLQHPNqlbRcrWNTMp95tzRCP17HTgjyauwXNeg452rrGk1eX1sJMC93T8/A3h8MsQnjzq4r//nVVmeFcgSeHw0xJ2Hytj1tG4Mu4ZDPDAYwK/s2UysvLgOqTLsiIFHNA0CyHdMTW3qKU6RSQlMnA0weMBB6CZvGPuGpSZe12EkHrkEMfDZEy6KgUQkgXvO+3hoIEh0UPxkIcKnjjkIYgk3krjnvIdzxcpOO0UAG2vUZ3RxIGLgESXNPBVo2m6jeoUOkWblsUiid1cZk+f9xNOlbRkFd6yysHUaXRWOF0Lc2+PhXCnC7pEQxYS7PSMJHBqLcGAswt6REI8OB/Diyt443WQpuKFRR57HEYiBRzTDm1EV6HxFHmZdurs2ZQic/t4kvGkc4N7ZqOP2FSYazWQfkQlf4l/P+zgxGaGnPL2D4oVA4tBYgAcHgorqc/c8g3F05hS8uFnnDUsMPKLZMKpUrHhVHpqd7q3pjcU4/b0CQjfZdKEA8NZOC69u1xMdVYgk8OREhPv6fDjTzKxASuwbjfDQYACvwtfubE3glib9qU4ORAw8olmoXWWibWcGSsolq0aPeejf60Am3P6Y1wX+cH0m8dRmTznGAwMBytPcXhnGwKGxEPtHw4p/b5otgduWmjx7Rww8orS0XG2jbq2R7i+VQN/uMsa6kndVWFOl4s82ZRIVmHYjiZOFGEPu9AKvHEo8ORFhIqj8okcvbzGwoYabVYiBR5QaPaOgdWcG2ZZ0H65BMUbvY2WUh5KPpm5tMfAnG+xEW/DdSE67I3kokXiTy1zKqALvWmPxKAIx8IhSJYBcq46Wa2xodnpPWBkDhQsB+vc6iBIumGkK8Fsrbbx+ibmo35LbV5jPOCRPxMAjSuvm1ATq11lo2GCl3jB25IiLkaMeZMKBVY0h8IGNNlbnF+dmjWpD4EObbI7uiIFHdLnoGQXN221ULdFTDT2/GGNgn4NSX/JODWurNLx/oz2tKiwL4iEhgN9ba6HJ4s5MYuARXVa5Nh1N220Y+XRv18kLAQb2OwjKyaY2dQV4RauBt3SasBbRUGdjtYq3dFq8EYmBR3QlNKy30LDehJJm0Ehg6JCLkWMuZMLzb02Wgt/stHBtvbYopveqdIHfXm2h1eajghh4RFeEagi07cwivyTdCh+RJ9HzSBnF3uQtgbbUaXjHKhPtC7w1jgLg1hYdL281YHLxjhh4RFeOWaNi6Utz0LPp3rbuaIRzPyogcBLu2hTAL7eb+LVlJjLawg2CzpyK31huoiPDtTti4BFdcfklOpbdmoNI+c6dPBfgwoMlyITbNqt0gf+6xsbVdQtzm35GFXhth4EXNxvQ+JQgBh7RlScE0LjJQtNWO9XfK2Ng6ICD4SPJO423ZRT8rx1Z2AtsACQAbK1T8VurLFQbnMokBh7R3N20ukD7jelXYQldie6HSigPJ6/CsrlWw9/syC6oDSxNloJ3r7GxtopTmcTAI5pzVq2Gjpuyqa/nOSMReh4uJT6qAABvW2nj15cZCyL0dAV44zIT/2WJwZuMGHhElUAoQHWngaatFtQUp91kJDF2ysfwEy7ihMWcFQF8YGMW2xfAet619RreucrCiC8x4sVwIpm4Gg1RpVPvfEPbnbwMNC9vXl1Az6twRkJ441HiiimXEvsSQTFGpkmDWaUm6sCe1wVqTQV7hkNMBvM3ITbXqjg+GeG+/gA/GQzw+EiIrkKMciTRaCrQFa7p0fzFSrA0r2UaNbRcbcMdieCOptctvDQQon9PGVatCrP60mtZhiJwa4uON3ea+LvjLkrh/Ay97/QEAH5+JlFgakdqZ07F1fUa3tpp4roGHcw94giP6AoTArCqVcSBRLE3hEwr8yTgTcTQbAW5Nh0iwRPeUgU6MipOFiJ0FSIslJlALwb63RiHxkLsGw1hKAIbajQWkqZ5h2t4NP9vYl2g9bpM+lVYfImeR0oo9iWrwiIArMqr+O1VFlYtwK4KoQQOjkX42BNl/OMZFxHX9oiBR5TaICsxzVKw8rVVUFI+NxY6Eqe+NTmtDSy/1KbjjcsN5BZgFRYJ4FwpxmeOO3hkMOBNSgw8otnyY4nv9/o4MBYmDj6rRsXq11VBSbl9jzMc4fT3koeeEALvXWvjpiYNC3XW74nxCP90zsWgG/NmJQYe0WwMuBIf3F/Cp4466HeSP1QbNlho2mZBpDyjOHjQw9ATybsq1BgKPrwli2W5hfkRkwC+1xNg32iImFObxMAjmrkf9vo4MhHhvj4f/3TWRTHprkcBtF+fRdXSdA9Oy0ii99EyCt3T6KpQq+HOzZkF2zC214nxwECAQsjEIwYe0Yz98zkXADDkSXzttIefDgWJN0mY1SradmZg1aU7zHNGI/TtKk+d+UvoDUstvGOVtWC38f+438e4z2lNYuARzcioF2P3yM9D5dhkhLtOuOguJQsaoQDVyw00bbWhmulWYRnv8jB0yEXkJ0tfXQHevcbCy1r0BfleHZuM0FuOwTEeMfCIZuDgWIjy06bJIgn8sD/A1854cBMO81RToGmzhZqVBtLcORK6EoMHHEyc8xNvI+3IqPiDdTaWZRfex82NgCMTXMcjBh7RjDw58eyRnBdJfPxIGXtHkncyMGtUtF6bQaYh3YJCzmiE/t1luGPJRpyqAK5v1PG7a2yYC/ATd3IyYr1NYuARzcTZ4nMHiRsD79pVmNZW+KplBpq2WdCsdBfRxk75GDzkJJ7atFWB/7LUwK8uMRdchZLucgyu4hEDj2gGRl4gRE4VYvzJvlLiAs1CAC07bNSsTndqExLoe6yMiTPJG8Yuzap4+0oTm2rUBbWJZTyQkFzFIwYe0fQ5l9jmfvd5D1877SKIk67nKVhySw6ZxvQbxp6/vwRnGkWrX9Sk420rLNQ9rSKMrgCNlgJrnlYjc0MJ5h0x8IguAz8G7jrh4qGB5GfiMg0alr0sB81Od2hVGghx7kcFhAmnWXVF4NeXm3hNh4GfVR7LagKvaTfw+iXmvDyzx6wjBh7RDF1qpCMBnClF+OxJF12F5KOr2lUm2q7PIO16X6PHPPTtcRI/+etNBX+4LoN1F9sOKQLYWKPif2zO4M82ZbC9bn51IjBVAbBzAs0D7IdHFafauPT3sCAGftwf4B9Pu/jD9RnkEoyMhAI0b8ug1Bdi5KiX2uuVETDwuINci4ba1Wain1ldpeIT23P4lQcnLobeVM+5d6yy8Op2HQfHIvx0OMSJyRBjF9c0q3SBYxMRepy4oo4BVOkCgolHDDyi6Wuxkk08FEOJr57xsLVOw2s7zEQbQYycgvYbMigNhKk2jPUmIvQ8Wp7qkp6gYawAcHOzjj/dmMEnjzlP/d+zmsDKvIbOnIZXdxiIJZ4KtwcHAvzxvlLFnXlrMBl3ND9wSpMqzvJc8t0b3eUYnz3h4vhkwoarAsi26mjbmUm1CgskUOgO0Le7PK1WQu9ea+NVrcazPoiKAExFwFYFsprAsBvji10uuopRxb1fHRkVgolHDDyi6Vs9zeapDwwE+OppN/FRBUUTqL/KQv16C0qKi2VxIDF8xMPIMQ8yYUWYrCbwwU0ZLH+BrgqTgcTXzri4vz+oyAPenTmVDxJi4BHNxKr89LboSwCfP+XiP3uSr8sZVQqat1vItmqpbrjwxiMM7HNQGgoTbWIRAFbkVLyk+blrbQYx8NCAj6+f8VCqwK4EhgJ05hSO8IiBRzQT1YaC1bnpjfImA4mPPuHgyHjy0mP5dh3NO2wYKde4nDzvY+BxB0HCPn6KuLjT8Tn0OhE+d8rF6WJl1jJpzyioNxWu4REDj2imrp1B/cvjkxHev7+EsYTtaoQi0LDeQsMGCyLFT4KMgOEnPIwec2d1SC2UwDfPeHhgIKzY92ldtYasxrgjBh7RjN3UPLMGrvcPBPjkkw5imbyrQtuNmampzRSFTowLD5VQHp55WB2dCPF/TriJO0TMhc01GnIMPGLgEc3c9Q3ajEpthTHwtTMe7u32E/+MWaVi5WuroKRc5cQbj3HyWxOIZ7D2FkuJ9+8rYcCt3LLMugJsqlE5wiMGHtFs1JkKdtTNbNTV78T45DFnWlv4cy06lr8il/rmi2J3iPMPFKe9u/Lb3T7u6w8q+j1alVexNKss2G7uxMAjuiJMBXjxDLuESwD7R0N85piDcT950jRtsVGf8noeAAzsdTB63JtW6LVYCmqNyk6SzTUa2jIqb1Zi4BHNhq4I3NSoz3h9yI2Ab3X7+I8L0+iSrgu0vyiDTEvK63meRM8jJZQHk6/nXdeo44MbbWQqdLrQUgW21qlosji8IwYe0exuTAEsy6nYVjfz8Okux/hCl4vDY2GyclxiqqtC27UZGFVpbtsESv0h+veU4U/jeME7Vtm4balRkVOGy7IKNtVoMDifSQw8otlrMhW8uFmf1QN/72iIfzjlYsRLeCZOE6hdbaJhvZXqJpY4kBg97mH0uJt4E0tGE/hva21cW19ZJW8FgPXVKjbUsBQvMfCIUpHVBa6u19CRmfltGsbAPRd8/Ms5L3HRZT2roHm7jXyHnmoVFr8Yo3+vg2JfkLgKy1XVKt6zxkKrXTkf1WpD4Jp6Hc0WHx/EwCNKdSRxTb0+q99TCCQ+9kQZT04kX0OzGzW0XmvDrEpxU4YEygMh+vc48EvJRpyGIvCKNgNv6TRhVMindUlGxUtb9HnVs4+IgUcVb0lGxY0N2qw7gQ95Em99pJB4A4sQQN1VJho2mlBS3DgiY2DosIuRoy5kwuW8GkPB21aYuLlJn/P3Q1eAbbUqttRydyYx8IjSHeUJ4MZmHRtTWC86OhHhQwdK0wg9gY6bssi1p7xWJYHzPy6iNI1zdmuqNLxztYUVOXVO61bWGQp+bbkJhdWiiYFHlL4N1SpuaNBS2aL/j6c9/PsFD0mLn2iWgs5fyqe7axNAWJY4/b0C/ELyXZu/3G7gTcuNOa1ssrVWxS0VMNIkYuDRgqQrAr+yxMCyFLoaTIYSnz7mYv9o8tFVrlXH0pfk0m0YC6BwIUD3T4qIEh6ONxSBd6228eJmfY7eB+B31tjP29mBiIFHlMrIQsNLm/VZb9yIJXBkIsLnTrroKScfXTVstNC01ULa84mDB10MP5G8q0KLreBDm+xUwn+6bm7S8JIWju6IgUd0WRmqwG+tslBvzv6WdSOJ7/T4uOeCB2caVVharsmgermR6r8r8iX6dpcxeSF5setttTo+tjUL8woe+rYUgT/dlIXN0R0x8Iguv3XVGn6z00zld414Ep8/6WLPcJC4xqVdp6H1OhtmdcpHFYZC9O0uw09Y7FoI4HVLDPzuWuuKXfvblhq4tp6jO2LgEV0RqgD+aL2N5hTqN0oAxyYj/N1xF31O0oaxQM1KE03bLCgpbtyUETB20sfQQRcySr6e99+usnFD4+WvdlJnCPzBOgsanxbEwCO6cqoNBR/dmoWewp0rAXy7x8c/nXXhxcmnNps226hZaabaSijyJAYPOJg46ycecbZYCj60MYO2y1iFRRXAO1db6MyzjBgx8IiuuNuWmri1RU9l/0gsgb9+0sFPh5Lv2rTqVLRcbcNq0FLdxFIeitC/14E3lmxqUxHAtQ063rXGQl6/PGtr2+o03LbUZFdzYuARzQVLFfiDq+xZ1dh8ujF/qrv42Wk0jK1ZYaBpqwU15Z51Yyc8DB5yEAfJhnlVusAblpp4RaueeumxelPgNztNrKliVRVi4BHNzU0rgO31Om5fYaa2a3D/WISPHC5jMmHQCFWgeZuNujVmqv+2OAL69zoY7/IS/8zKnIo7VllYU5VeFRZdAW5t0fGqdoM7M4mBRzSX8rrAG5aZuKlJS+0h/+8XfHy5y03eVSGjoOPmLOy6dEdAQTHGuR+X4I4n37V5Q6OOt6+0UJPSiHNlTsXtKywsYUdzYuARzS0BYHVew+0rLCzPpfNQLoYSX+xy8eBA8jNxmQYNna/Op1pgGgDKgyHO/GcBccJdm5Y6Nf34ylZ91g1jq3SBNy03cVOTDvZ3JQYeUQXQFeA1HQZev8RARk3nqMLxyQifOT6NKiwCqOk00f6iTLr/OAmMn/TRt6uc+EeqDQUf25ab1a5NAWBng4b3rLVhcSqTGHhElSGWU+fRfneNhesbtVRGI7EE7h8I8JXTbuIqLEIBWq/OoGalkequzTiS6NtVxuS55CPO9oyCz+3MwZrhxWi2BT6xPYusJhDJxBXPiOYF9c43tN3Jy0DzgZTAmB/jQjnGqUKEA2MRDo6FGHBjZFSBfaMhvHj2fyeIgZ5yjJU5FStyaqIgVXUBs1rF5PkAoZNeTMSBhF+KkV9iQEvYYbwzp8KNJPaMhIim+VLeucqGrQkcGovQVYww4kmUQgkJwFYF2BWI5jMhv7mDX+Ko4o14MfaOhPhBn4+HBgKcLMTPGIEpmBqNpHkz/1Kbgb/elsWa6mS7HyNfon9vGd0/KSN04tReh2oJtF6bQfsNmcShN+TG+O3Hivher5/4mghM7YB9ekgaCrAsq+KGRg2vaDVwQ6OOtgwnhogjPKLLMqo7WYjw9yddfPxJB/f1BRhw5bP62V2Ob23nShEMReCGRh1GgmGeogqYeRXeZAR3JErc0fyS1yAE/EIMq1aFXadCJHgtlirQnlXw+EiIIS/51fnF/zKSwKgvcXAswn39AQbcGE2WgjZb5WiPGHhEqYUdgBOFEH99xMHXz3oYcq/sZER8MWxX5JXEHdc1U4GeU1DsDRAU0xvlha5EWJbIt+vQE7QGUgTQYCpQBfD4aIRyNPtr58XAkxMRzhZjLM0qWJpl6BEDjygVI16MTx9z8I2zPkrh3My8OxFwYCzEq9oM1CVpTSQAI6dAUQUmLwSJK6YkERRiQAD5pUaiYxCGItCRVdFbjnBkIkp8vvBSXwJ6yjFGfInNtSoaLU5v0vzBu5UqUiSBRwYDfKnLQzmc22Xms8UY795dhBclr8LSuNlC3dr0d20O7HMwfip5FZYWW8E7V9vYUpte8Wc/Bn7Y5+PfznsohtwCQAw8olkpBBL/+5hbEQ9UCeCRoQAff9JJPEpSNIHlL8/Dqk23UkkcSJz+XiF57zwAV9druGOVhaYUR2NuBPzreR9HxkPerMTAI5qN3SMBfjocVMzrCWPgC6dc/LDPn1bpsdW/WgXNSnehKyjGOHnPJKJpbEZ5y3ITr23XU2mr9DPHJiI8MhQkPq9IxMAjeg7fOO2lsuaUpgE3xv8+5uBkIXlXhaqlBtpvzEJJuX3PeJeP3sfKiBOOgA1V4P0bM9ie4tSmBHBfX4BRj4FHDDyiGXFCifsHgop7XZEEdo+E+HKXi5FpnHBv3mGnvp4HAP17yxg75SVuGLs0q+LDWzNoSXFqc99oiCE35k1LDDyimTg2GWGgQh+ihUDiX857+H6fn7hLum4raNuZRa413a7hQSlG364yyoPJ19FuaTLwxxvs1HrnjfkSJyajihuNEzHwaF44XOEbIbpLMe467uL4RJTswLsAsi0aWq7OQM+l95GTMVDoDjGwr4wgYbFrRQBv7jTxpuXp9fE7NhmCYzxi4BHNwMnJqKJfnwTw+GiIz5xwMOEnG9oomkDdVSbq15kQKW7cjAOJ4SMeRk94kAmHWbWGgveutbEtpR2kZ0tx4mlVIgYe0dMMzoM1oVACX+ny8J3u5Gfi9IyC1msyyLXpqb6WoBijf3cZpYFkI2MBYEONhvetz6Amhc00I14Myb4KxMAjmr75cphZAviT/SUcm0w+BZtp0tB6jQ2jKt2PXrE3RP9eB0Ep2ZcFVQAvazHwtpUWzFkO9H7WTYGIgUc0TfPpWNewJ/GeXcVpbbJp2GChYYOV6tQmAAwddDBy1E08tVlnCryl08SNjTpm0+s1SrtNBREDjxYLY57dlQfGIvxkGscohCrQfkMGVUvTndqMQ6D74TIKPclfy6YaDe9YZaFjFi1/DAWpH7kgYuDRopDXK+/pmVEF1lSpaLUVNFsKOnMKdjZouH2Fib/YmsHmaR7oNvIqlt2ag1md7jDPG49w7r4i/GLyXZuvajPwlk4T9gyHeVlNMO9oXtB4CajSNJqV+T3sjpUWttZpkBdHNXlNoNFS0GQpibqiPyvY2w0sfUkWXfcWEldMSWLyfIDuh4pY/so8lAQhltUE3rXaxuOjIb7fO/0D/3WGAkYecYRHNANLs2rFvSYnlvh+r4+1VSpe3KzjhkYdm2o1tNjPDLswlgiTnsIWQP06C83brXRfrASGnvAwfNhN/CMttoK/3JZFwwy+bLRlFPbFIwYe0UyszFfebSkl8OhwiE8eLSN4gUDbPxbikaEAYcKDaaop0HpdBvmOdCdbwnKM3p+WUZrG2uK6ag1/e01m2mO1ZVmF4zti4BHNxFVV6oymCC/7KC+S+Fa3j//o9p93J+mED/z9SRe7h8PE5basWg3tN2RTrcICAOWhED2PJq/CIgC8rsPCHausxLs2hQBW5Svz/SJi4FHFa7IUtNuVeWueK8b46mkPJyefv6zY4fEIf3/CQZ+TMGgUoLrTQPNWG4qRXnLIGBg/5WPosJO487qmAO9bb+Paei3RqK3RFGixOcIjBh7RjAghcHV9Ze6nkgB+Mhjg3857KLxAiNx9wcc/nXUTr+dptoLGzRaql+kQKX4qg1KMwQMuCt0BZMKjgksyKt633say7KVfyNoqFVmNjxFi4BHN2Isa9Yp9baVQ4ptnPTw+Ejzv1KYfA3973MWD01hDyzRqaLkmA7Mm3U07pf4QfXvK8BP28dMV4OYmA29dYaH6EkdENtZoyGoc3xEDj2jmgdekoZIHDl2FCF/qcjHhP/+wqc+J8cEDJZxPWO4LAqhZYaB5u51uw1gJjJ30MXjAQZywjE2NIfAby03c0qzj+fJMFcCWGhU5Hm4iBh7RzC3NqliTVyv29cUA7u0JcH+//4L/3cGxCH9+sJS4d56iCbTssFGz0kj39QYSvbscTJ7zE//MipyK31ljYeXzvA9ttoIVeQ06d6wQA49o5ixV4KYmvaJfYymU+NgTDvwXCDMJ4Ds9Pr5wMvmZOM1W0PmqPLRsuh/PsByj694CQid5FZYXNxu4fYX5nNVvNtaoaMvwEUIMPKJZMVWBW1tmV9T4SjgyMbUj84XGb5OBxF0nXewaDhLXWLaqVax+XRVEyhfAHY3Q9Z0CZMKpTVUA711r4+Ym/Rk7MRUAW2v1it1NS8TAo3lDFcDaKg1XVakV/1o//qSL3kucdesqRPj0MQc95eRdFWpXm2i91k69q8LoMQ8D+93EoWeqAh/fnsWyp50TbM0o2FyrIsMNK8TAI5q9Rkvg5ma94s94DboxPnfKecGD5qEE7u8P8M2z7gseZ3g6oQBt12VQvdxItRtBHEr0PlbCZHeQuK3PyryKv96WRZ059ULWVanYUMPdKsTAI0pFjaHghkYdtUZlR54EcM95Hycvse1/1Jf4x9MeHh4KECYc6BlVKtp2ZmDXpzvMc8ci9O0qwx1P3rz2tR0G3rlq6qjCtjoNy3N8fND8ot75hrY7eRmoIr+NianSVYfGI5wpxhX9Wp0IqNEF2mwFP+gLMOI999BpxJMY9WLc2KSjNkHjPyEAI6dCxkCpL0yvq4IEgmIMVRfItepQEkxNCiGwMq8ijCVe3GJgbRVHeMQRHlFqOnMqrm/QYVX47pVyKHF/f4CzpeiSo8EHBwP8w0k38VEF1RRo3GShZkW6VVhCR2LwgIuJcx4S1rpGe0bF+9ZncH2DzpuTGHhEabJVgRc16VhZ4dNnEsCJQoT7+y9dWcWLgLtOuPhRX/IqLGaVitbrMrAb0h1VueMR+h5z4I0lq8Kiiqlap5XYpJeIgUfz3s4GDdvrtYo/ojDkxnhkKMS4f+nhUjmSePeuIgac5FVYqpYaaN5hQ7XSrcIyftrHwH4HkS95sxEDj2guZTSB17UbaM9U/ihvyI0x5CYLsX43xnv2FBPv2gSAlh02alebqb/23sfKGD/t82YjBh7RXHtxi4HttZU/ypNIvNMfAPDDvovreVHy0mPLbs0h05Turs04kDj3wwKckZA3GzHwiOZSlS5w+0oTVQts7ciNJD5/ysGPB4LEG0esGhXLX5GHnnLpMWckwrkfFRGWY95wxMAjmksvaTbw0paFtzvwfDnGXSdcHJtMPrqqWWmibWcm/Sosxz307S0n7p1HxMAjugwymsCfbMggt8DKWYXxVFPZb5z1MJZw44gQQNNWG/XrrFRfi4yAwf0uRk94vOGIgUc0lzbVaPidNdaC+3cVw6kqLD/u95FwOQ9GTkHrdTYyzekeVfDGI/TtLnM9jxh4RHNJFcAfrbPRmV14t26vE+NTxxx0JexMDgHk23W0XmNDNdMb9UoJFM756N9bRhzwqAIx8IjmTJWh4M82Z2CrC+/w867hEHedcDCRdGpTEahfZ6Fhg5Xqel4cAcNHPIwccyFjhh4x8IjmbJT38lYDv7rEwALMPHyhy8O3u5OX+9KzCpq328i16RApXg9/Mkb/4y5KA+H0zloQMfCI0tNgKnj7Smte9MubLjeS+J+Hy9g/lrz0WK5dR8sOO/Uu6ZPnfAzscxC63LZJDDyiublxBbC9TsNbOy3UmwtvmHeuFOND+8voT1h6TAigfr2Fxs1WqgWmIYGhQy6Gjri86YiBRzRX8rrAG5YZuLXFgL4A7+SfDAb41NEy/ISDK9UQaL8+g3xHumcVI0+i5+ESitModk3EwCNKWUdGxXvWWFi7AKc2Awn88zkfd59PfibOyKtY8ctV0DLpjnq98Rhd904i9LiYRww8oitKYmqta8yPsb5Gw3vX2qhegC1r+pwYnz3h4Mg0OpNnWzQsf0U+9ddS7A1x/v4ibz6at9iymOaFMAYmghg/GQxw93kPjw6H6C3HiCQgMDW9WQ4X3uhDAnh8NMRdJ1x8eGsGdUay76gN6yxMnvUxdNBNvNszyYsZOuyiaqmO+vVWqjtCiRh4RAAmfIkHBnx8+riDnw6Fz6pEIgFMLuAD0kEMfKvbx7Y6DW/uNBN1f1dNgbbrMygPhij2plcxJXRi9Dxaht2gItvMruc0v3BKkyrasBfji10O/vDxEh4eDBOX3VpoBtwYX+hycWA0RNJz4HaDhtadGRhVKX7MJVAeCNG324Ff5FEFYuARpaIUSvzbOQ9/e9zFBbaswb7REHeddDHiJbsWiipQu9JEw0YLqpHe/GMcSoydmKrCwtJjxMAjmu1DVQIHx0L83XEXPQy7p67Jf3T7+Mrp5Gfi9KyC5q02ch0pV2EpxBh43Jk6qsDMIwYe0cw5kcQXTrk4WYx4MX5h1Ps3Rx38dMhP/DN2g4a261Ke2sTU1GbvrjL8Er+QEAOPaMbOFCP823kvvR2GC8iwJ3HHT4sYTXgiXShA7WoTTVttiBSLj8oYGD3qYfiww4axxMAjmqmvn/HgcHD3vE4VY/z3fSX4cdKuCkDHTVnkO9LdmC1j4Nz9JZQGWIWFGHhE0xZJ4N5unxfiEr7d7eMbZzwECUdXiiaw6nVVMKvT/djHgcSpb03CL/AbCjHwiKblfCnCKa7dXdK4L/F/Tjh4fDRIvG/Ertew7NYcNCvdU+Ol/hAXHiwhYukxYuARJXdgLPlZs8VMAjg2EeHvT7i4UEr+BaF+nYXGrXa6XRUwVYVl6AmX63nEwCNK6tgER3dJeTHw/T4fd5/3UUx4Jk7RBVqutlHdaaT6WiJfon9PGZPnOR1NDDyiRHodDhGmY8ST+PwpF3tGguRVWOo0tF6bgVWXYpcJCZSHIvTvdeDxSwsx8IgubcLnfOZ0dRUjfPKog343+VGF6k4DTVssKCl2mZCRxNhJD0OHXcQh30di4BG9IG+eLuCZCrA8q6Bxmh3YM6rAmryKrDbz4Ikl8IO+AF865SKcRsPYpm02qlcYUy0nUhJ5EgOPO1NTm8w8YuARPT9tnrWdUQTQZiu4Y7WFP9uURa05vY+VpQFv6TTx4c0ZrMmrMGbxqfz4kw4eHPAT54xZpaLtWht2Q7oNdN2xCH27HLjjnNqkCnq28BJQpclWYOLpCmApAl4sIQHoikBeE2i0BFblVbxpmYlXtxt4aHBmrXiqDAW/vcrClloN3zzr4cBYiAE3xoQv4V/8m4YiEMYSfvz8Aycnkvj9vSXcfYuC1VXJPt7VK0w0b0v/WMHoCQ/ZFg0dL8qmOm1KxMCjBaPOrLyJB0sReGuniVpTIJaArQq02ArWVKnYVqfBTqFkl6YANzfruK5Bw5MTEY5OROgpRyheXAsrhxL39vg4c4m2PCcKET5yuIxPXp1DfYJrKQTQvN1GqT/E0CE3vYsmgb49ZWRbNdRfZfHGJgYe0S/qyFRe4DmRhKoA71uXQf4yj1ZMVWBbnYZtdT//eLoXi2mXwmTLYvf2BNhS6+K9V2WgJ7icmqVgyS05lAZClAdSbBhbljj/oxIyDRrsBj5uaG5xDY8qTmdWrbjXFErgX875+Oez7hU/FC8BPDIY4MtdLgYT7sIshRJfOe3hR/3T6KpQr2L5K/KpV2EpD4U496MiIu6+JQYe0TNdVa1W5Osa8mJ8+bSHPSNXtlDyuWKEL5128eRElHgzigRwshDhH0666JpGjcua5TrabsymumsTAMZO+eh9rMybmxh4RM8Y4eUUVFfgJodYTnUd/3KXi1HvyhyOdyOJ7/b4uOe8j+kea4skcF+fj6+fcVFO+MNCFWjeaqNudbpVWOJAYmCfg/HTHm9wYuARPXVTCoFtdZU5yovkVJeCe3t8BJd5blMCODIe4lPHHMz0DLcXA1897eG+/uSBaeQUtN2YhVWf7nvgTUToebQMj0cViIFH9HPXN+oV+9qGPImvnXZxbDK6rOeqi4HEp445ODfLjuIXyjE+e9zFyaSvVwD5Nh2t12Sg2SmOtCVQOB+g//EyQpfl44iBRwQAuKlJh1LBR7ceHQpx93kv8VThTPxHt4d/v5BOIeYHBgN8/pSDUpi8wHT9OhN1a00oKZ6LjHyJ4Sc8jHf5iCNuYiEGHhE2VGtosSv39gzl1FThobHwsvz+86UIf/GEAz+lgVB88fX+2/nka2hmtYqWHTYyTWqqm1jcsQj9e8pwRzi1SQw8IuR0gRsq/NxWdznGp485iGS6I5VYSnz6mIOTKXcQnwwkPnK4jAOjyUM6166j9dpM6kcVJi8E6NtdZsNYYuARmYrAS1uMin+d3+0N8MO+dPu/7R4J8W+Xqafc+VKMP95XxHjCM3FCEWjYYKFhY7qVUmQEDB1yMXLM5c1ODDxa3HQF2FGnodWu7FvUjSQ+uL+c2o7NMJa464SDwct47OGx4RB/daQEKZOv5y17WR52yrs2I1/izH8W4I2HvOGJgUeLW7Ot4EVNesW/zicnIvzT2XTOlz0wEGDXcJS4xc9M+DHwz+d8/EePn7hqjGYKrH1jNdSUpzZDR+L43ZOIPO7aJAYeLWL1psDNTTqsCr9LJYDPnZr9YfRCIHHPBQ/d5cu/maO3HOPvjjs4NhkmPlqRbdax9JZc6p0PihcC9DxSRhxwPY8YeLRIGYrAlloV66orv+jwickI3+7xIWd6Mk9K7B0J8NhwmNrOzEuF9N7hCF845WJ4GmfiGrdYqFtnQqT45JASGNjvYOyUD8nMIwYeLVar8yp2NmoV3xR2MpD4drePkRmO8oqhxIODAboKV25qrxxJ3HPex/d6fLgJz8RptoK2azPItqY71RwUY/TtKqM8EPCmJwYeLU61hoIXNepoz1T2rRpJ4PBYiEeGZrYBo6sQ48GBEM4VPozd48S462TywtRCANkWDS1X2zDy6b0nUgKFngAD+xwEJa7nEQOPFiEhgBubdGyu0VDpPbN7nBgPDgRwpll9JYyBg2PBtM7HpengWIhPHXVQSLiGpmgCdVeZqFtnQklxtjkOJIaPeBg97rEKCzHwaHFqsRW8vE1HvVnZkRfEQFcxQt8060QWQ4kjExHKc/SQDyVw9wUPXz+T/EycfnFqM9eW8tRmKUbv7nKqTWiJGHg0f0Z5AH6lw8SqvFrxo7wwxrSPFMQSV2SjyqXC+gP7S3hiGmfi7AYNrTszqU5tAkC5P0Tf7jKCMqc2iYFHi3SU9+vLTGQqfffKPOZEwB0/LaLPSR409VeZaNhsQaTczWnokIuRIy53bRIDjxanNy4zsb5K5YW4jA6Nh/j4kTImg+SlxzpuzKJqWbpl4GQMnH+whGI3d20SA48WoQZLwe+ts6Dzrr1sIgn8yzkf/37eQ5hweKVnFCx/eQ5Wyk17g2KMM98vsGEsMfBocXp1u4lXthm8EJfRsB/jc6dc7BmeRleFVh1Lbs5CNdKdci50B+h+pISIVViIgUeLTUYT+LNNmYrfsTmfxXLqqMIXu1z0TGPjSN1VFpp32Km/npEjHoYOOnxjiIFHi8/6ag3vXmPzQlxGXgz8+wUfP+jzkfS0hGYJNG+3UbU83RF44MTof9xBget5xMCjxcZQgN/sNHFtvcaLcRk1WQrabAXqNAbTmQYNbdelW4UFkkcViIFHi1h7RsV719qc2rxMsprAbUuN6bdnEkDNChNN22yoKXZVkBIYO+Fh8KDDrgrEwKPFRVeAW1p0/PoyE5bK0EuTJoAbGzW8ZbmJ7AzOPaqmQNMWC9UrjFS7KoSuxOABF5MXAkgO9IiBR4tJk6XgzZ0mrq5XoTDzUhw9K7hjtYU1s2jLZNdPFZi2atM9qlAeCNG3pwx/kkcViIFHi4gAsKVWwztWWmi3eSunMnIWwG+ttPDKVmPWZdyqVxho3mFDSbk6zvhJHwP7HY7yiIFHi4uhCLy2w8SblpvIcGpz1l63xMA7V1upTBMrqkDzNht1a9PdtRmHEv17HIyf8viGEQOPFpe8LvD762y8qIm7NmdjQ7WKT2zPot5M77Gg2QqWvzIPsybdR01QjnH6uwX4BU5tEgOPFpkGU8E/7MyhhVObM1JvCnz++hzaMunXKjWrVKz+lepUN7AAgDseoeveAuKYuzaJgUeLTKut4u5b8mi2OLU5HbWGwMe3Z7GpRr9sfyO/VEf7jdnUuyqMn/bRv5vrecTAo0Voe52OT+zIchNLQnWGwO9fZeM17eZlLcqtqALNO2zUrDAhUvw+EgcS/XvKmDznAxzoEQOPFhMB4DXtJt63zkYbQ+8FVRsCb+00cfsKC9XG5R8Vm1UqWq+zYTWkO8xzxyL07SrDHWOXdGLg0SKT0QR+o9PEu1ZbaLZ4iz+XrCZw2xID715joy1zZa6RUICqJQaattrQUvybMgYmzvoYPOQidDm3SQw8WmTqTQW/tcrCHatMlh/7BboCvH6JgT9en0Fn/so21FVNgcZNFmpWGBApHiMJXYmhgy4mz7IKCzHwaBFqshT817U23rXaRl5n6P3MG5eZ+MiWqbCbi6ti5lW07czArk95anM8Qs9jnNokBh4tUnWmgvdvtPHH623wXDrwzlUWPnNtDq2ZuQk7AIAA8u06Wq+zoaY5+pbA5Dkf/XsdxCF3sBADjxYhUxH47xsy+Ntrcqg1BBZb7gkAeU3gAxsy+F87srArIfkFpqqwrDGQ6hsigb5dZYyxCgsx8Ggxe8cqC1/YmcPGGu2ybsGvJKoAOnMq/v+tGfzRehtmBQ1zhSLQ+co8Mo3pVsiRMXD6uwWUhzm1SQw8WsR+qd3E312bxavbDVQv8HU9SxW4sVHHx7Zl8LaVFnIV+O/Vcyo6X5VPt2EsAH8yxtkfFBGUuIOFnvYF8M43tN3Jy0CL5hueANpsFdvrNFiqQHc5wmQgF9yZ5VpD4M3LTbxvXQa3tBgwK7h/klmjQkqgkHKfO288gqIJ5Dt0CPaPIgYeLUZCTG1m2VKr4qoqFZOhxNlijIUwFhAArqnX8MGNGfx/Ky2sra78XoFCAFatCn8yRnkgxWlICXjjMcwaNfVpU5qfeBfQolVrKHhVu4kttRq+3+vjU8dcnJpF9X0FU50bYgkUprFL0FCAal3BqB8jmsVQsz2j4B0rLfzaMhOdOQX6PBrV6DkVLVfbcIZCFPvSCz1/MsLAXgeZBg0ZdtPgCI8jPFrMFAFUGwo21+q4bamBBlNBVzHCRDC95FEFcGOThttXWugqxBj1k/98lS5w+woLa6pUHJ2Iph169aaCt6808b+2Z/HqDgPNtgJVzK8pPCEAI6cAAih0h4iDlCaZ5VToCVUg32Gk3oyWGHhE8++DIIC8ruDGJh2/sdxEZ1bFsBejEMrn3DUvLv6MoQjkNYH3rrXxyR05AALf7/Mx4iV/YGc0gdctMfEn6zNosRWcnIxRjp5dC/lnf1NXAFMVWJZV8Z61Nv5mRxZv6rTQZCnQ5vFalVAErLqnTW2mlXlyqt6mVasg06hDMPMWLY7xiX5Bo6Xgt9dYePsqE0cnIjwyGODAeIizhQhjwdQDNKcBy3MqrmvQ8LoO82n1KGc+JZrTBd61xsZty0z8oNfHTwZDnCqEmAgu/v81YGlWwcYaDTc06thRp1XUMYNUHkiWgparbZQHQxS6g9RCLyjF6NvjwG7UkGvRAYYeA4+Ifk5XBDbXathcO/UxkQDCWEJKQFPEZdsM0mAqeHOnhTd3Pu1vAtCFWBSjk1yrjpZrbHjjEfxCeluJChcC9O91sOxWFXqGJ7IWI77rRAmJiyFoqOKK7Xx86m8qYlFNxTWss9C42Ur99w4ddjFy1OXNzMAjIqqQB5Mu0LYzi+pOI9XfG/sSPY+U4U5EvMgMPCKiymDkFaz4pTyMqnQfU+5ohKFDHOUx8IiIKkimScPyl+UgUn5SDR1yeHEZeEREFUQAtWssNG+3Ux/lRQHrbDLwiIgqiGYJtFxjI9+R7nGCoMieeQw8IqIKk2nQ0HqdDTPF9TxF53Vl4BERVRihCtSsNNGw0UqlS7qeUaDZfPwx8IiIKpCeUdC01b7Y7md2v6u604CistwKA4+IqEJlGjS0XZ+ZVcNYoQq0XmvzYjLwiIgqmABqOg20XJOZ8SiveauFXJvBa8nAIyKq8MxTBdpvyKB2rTntn821aljykmzq5/qIgUdEdHlCTxFY81+q0bjl4iaWSyzHKbpA9UoDq19fDSOr8gIuUuyWQETzkqoLrHptFQaXOBg67MIdjRA6EvHFbvNCnWo3ZFQpqFlpoGWHDauWjzwGHhHRPKRoAs07MqhZZWLyfABnKERQjiFjQLMF7FoV+SUG7EaVuzKJgUdE85sQgFWjwqqZmqqUEoAE1+mIgUdECz8A2dGcnnNGgJeAiIgYeERERAw8IvpFQkz/QyUgwP0URAw8onmlVheoNaaXXpYKtFr8KBIx8IjmkaU5BWurVGgJM09gKuy21PEwNBEDj2geqTcVvKLNQHsm2UfLVAVev9TAkgwDj4iBRzSPCAC3thj4zRUWqvRLD/NuW2rg9hUWFK7hEV12PIdHlLIaQ+B311io0QU++kQZY7581n+T1ab+m/estdHE9TuiK/OFVH5zh+RlIEqfH0v0lmN886yHhwYDDLgxanSB6xp0vHGZgauqNdjcnknEwCMiIkoT51KIiIiBR0RExMAjIiJi4BERETHwiIiIGHhEREQMPCIiIgYeERERA4+IiBh4REREDDwiIiIGHhEREQOPiIiIgUdERMTAIyIiYuAREREx8IiIiBh4RETEwCMiImLgERERMfCIiIgYeERERAw8IiIiBh4REREDj4iIiIFHRETEwCMiIgYeERERA4+IiIiBR0RExMAjIiJi4BERETHwiIiIGHhEREQMPCIiIgYeEREx8IiIiBh4REREDDwiIiIGHhEREQOPiIiIgUdERMTAIyIiYuAREREx8IiIiIFHRETEwCMiImLgERERMfCIiIgYeERERAw8IiIiBh4REREDj4iIiIFHREQMPCIiIgYeERERA4+IiIiBR0RExMAjIiJi4BERETHwiIiIGHhEREQMPCIiYuAREREx8IiIiBh4REREDDwiIiIGHhEREQOPiIiIgUdERMTAIyIiYuAREREDj4iIiIFHRETEwCMiIqpA/w89eufywRBaYAAAAABJRU5ErkJggg==" alt="" aria-hidden="true"></h1><p>Por tu salud, para tu cesta</p><nav aria-label="Secciones"><a class="opt" href="#cerca">Cerca de mí</a><a class="opt" href="#productos">Productos</a><a class="opt" href="#valoracion">Valoración FACE</a><a class="opt" href="#nosotros">Sobre nosotros</a></nav><button class="inst" id="inst" type="button" hidden>Instalar la app</button><p class="ioshint" id="ioshint" hidden>En iPhone: pulsa Compartir y luego «Añadir a pantalla de inicio».</p></main>
+<div class="wrap">
+<header class="top"><a class="brand" href="#inicio" aria-label="NOGLU, volver al inicio">NOGLU</a><nav class="sw" aria-label="Secciones"><a href="#cerca" data-n="cerca"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Cerca de mí</a><a href="#productos" data-n="productos"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11H6.2L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>Productos</a><a href="#valoracion" data-n="valoracion"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>Valoración</a><a href="#nosotros" data-n="nosotros"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg></span>Sobre nosotros</a></nav><button class="cartbtn" id="cartbtn" type="button" aria-haspopup="dialog">Cesta<span id="cc">0</span></button></header>
+<p class="note">Versión beta. Los precios son orientativos y la disponibilidad en las tiendas de Vigo aún no está confirmada. Comprueba siempre el etiquetado «sin gluten» en el envase.</p>
+<div class="view" id="v-cerca">
+<section class="near" aria-labelledby="nh">
+<h2 id="nh">Tiendas cerca de ti</h2>
+<p>Escribe tu código postal de Vigo y te mostramos primero las tiendas de tu mismo código, y después las de códigos cercanos.</p>
+<div class="cp"><input id="cpin" list="cpl" inputmode="numeric" maxlength="5" placeholder="Ej. 36201" aria-label="Código postal"><datalist id="cpl"></datalist><button id="cpgo" type="button">Buscar</button></div>
+<div id="nres" aria-live="polite"></div>
+<details><summary>Ver códigos postales de Vigo y tiendas por código</summary><div class="cpl" id="cpall"></div></details>
+</section></div>
+<div class="view" id="v-prod">
+<section class="cmp" aria-labelledby="ch">
+<h2 id="ch">Compara productos</h2>
+<p>Escribe lo que necesitas (por ejemplo «pan de molde», «galletas» o «pasta») y compara precio, peso y precio por kilo o litro entre supermercados.</p>
+<div class="cmpt"><input id="cin" type="search" placeholder="Producto que necesitas" aria-label="Producto que necesitas"><select id="csort" aria-label="Ordenar comparación"><option value="u">Más barato por kg o l</option><option value="p">Precio: de menor a mayor</option><option value="w">Peso: de mayor a menor</option></select></div>
+<div id="cres" aria-live="polite"></div>
+</section>
+</div>
+<div class="view" id="v-val">
+<section class="face" aria-labelledby="fh">
+<h2 id="fh">Valoración según FACE</h2>
+<p>Basada en la tabla «Clasificación de los alimentos aptos para personas celíacas» de FACE (edición 2026, la vigente en celiacos.org). El orden de más a menos recomendado es una lectura de esa tabla: Genérico, Específico, Convencional y No apto. FACE no publica una puntuación numérica.</p>
+<div class="tools"><select id="fsort" aria-label="Orden de valoración"><option value="best">De mejor a peor</option><option value="worst">De peor a mejor</option></select><select id="fcat" aria-label="Categoría de alimento"></select><input id="fq" type="search" placeholder="Buscar alimento (ej. chocolate)" aria-label="Buscar alimento"></div>
+<div id="fres"></div>
+</section></div>
+<div class="view abt" id="v-nos">
+<section aria-labelledby="nsh">
+<h2 id="nsh">Quiénes somos</h2>
+<p>Somos alumnado de 2º de Actividades Comerciais del CPR Mendiño, en Vigo. NOGLU es nuestro proyecto de emprendimiento del curso 2026/2027, dentro de Xestión dun Pequeno Comercio.</p>
+<p>Somos tres socios y trabajamos sin sueldo fijo. Lo que nos mueve es ayudar a las personas que no pueden o no quieren consumir gluten, sin buscar un gran beneficio. Xabi Guimeráns se encarga de buscar los productos, pasarlos a una hoja de cálculo y montar la app.</p>
+</section>
+<div class="mv">
+<section aria-labelledby="mih"><h2 id="mih">Misión</h2><p>Ayudar a las personas celíacas de Vigo a encontrar productos sin gluten y a comparar precios entre supermercados sin tener que mirar cada aplicación por separado.</p></section>
+<section aria-labelledby="vih"><h2 id="vih">Visión</h2><p>Empezar en Vigo con cuatro cadenas (Mercadona, Froiz, Gadis y Alcampo) y, cuando la base de datos sea sólida, ampliarla a más cadenas y a otras zonas de España.</p></section>
+</div>
+<section aria-labelledby="vlh">
+<h2 id="vlh">Valores</h2>
+<div class="vals">
+<div class="val"><h3>Transparencia</h3><p>Un producto solo se da por disponible en una tienda cuando está comprobado. Mientras no lo esté, la aplicación dice que no está confirmado.</p></div>
+<div class="val"><h3>Solo productos específicos</h3><p>Incluimos los elaborados y presentados como sin gluten (pan, galletas, pasta, pizzas…), no los alimentos que lo son por naturaleza, como el arroz, la fruta o la carne.</p></div>
+<div class="val"><h3>Independencia</h3><p>NOGLU no depende de ninguna cadena y muestra las cuatro con el mismo formato, sin favorecer a ninguna.</p></div>
+</div>
+</section>
+<section aria-labelledby="enh">
+<h2 id="enh">Encuéntranos</h2>
+<p>Puedes encontrarnos en Instagram y TikTok buscando <b>nogluspain</b>.</p>
+</section>
+<section aria-labelledby="cth">
+<h2 id="cth">Contacto</h2>
+<p>Para reclamaciones o comentarios, escríbenos a <a href="mailto:nogluspain@gmail.com">nogluspain@gmail.com</a>.</p>
+</section>
+</div>
+<div class="view" id="v-prod2">
+<div class="stores" id="stores"></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar producto o marca" aria-label="Buscar producto o marca">
+<select id="cat" aria-label="Categoría"></select>
+<select id="sort" aria-label="Ordenar">
+<option value="name">Ordenar por nombre</option>
+<option value="asc">Precio: de menor a mayor</option>
+<option value="desc">Precio: de mayor a menor</option>
+</select>
+</div>
+<div id="list"></div>
+</div>
+<footer>Valoración: FACE, clasificación de alimentos 2026 (celiacos.org). Ubicaciones: directorios de tiendas (Tiendeo, Páxinas Galegas); los códigos marcados «aproximado» se han deducido de la calle y conviene confirmarlos. Fuentes de precios: Gadisline (11/2026), tiendas online de Froiz y Alcampo, y webs de consumo para Mercadona. La fecha de cada precio es la de la fuente, no la de la tienda.<br><button class="lnk" id="ckset" type="button">Configurar cookies</button></footer>
+</div>
+
+<div class="ck" id="ck" role="dialog" aria-labelledby="ckh" hidden><div>
+<h2 id="ckh">Usamos cookies</h2>
+<p>Usamos cookies únicamente para guardar en tu cesta los productos que elijas, de modo que sigan ahí cuando vuelvas. No las usamos con fines de lucro: no hay publicidad, ni análisis, ni venta de datos. Si las rechazas, la web funciona igual, pero no podrás guardar productos en la cesta porque no se almacenarían tus datos.</p>
+<div class="ckb"><button class="ya" id="ckya" type="button">Aceptar todas</button><button class="no" id="ckno" type="button">Rechazar</button></div>
+</div></div>
+<div class="sh" id="sh" hidden></div>
+<aside class="dr" id="dr" role="dialog" aria-labelledby="drh" hidden>
+<header><h2 id="drh">Tu cesta</h2><button class="x" id="drx" type="button">Cerrar</button></header>
+<div class="cl" id="cl"></div>
+<div id="cf"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script>
+const D=[["Mercadona","Pan de molde blanco sin gluten","Hacendado","Panadería","500 g",2.9,"≈2024"],["Mercadona","Pan de molde cereales sin gluten","Hacendado","Panadería","470 g",2.9,"≈2024"],["Mercadona","Pan redondo sin gluten","Hacendado","Panadería","160 g",null,null],["Mercadona","Baguette sin gluten","Hacendado","Panadería",null,1.99,"≈2024"],["Mercadona","Hogaza sin gluten cortada","Hacendado","Panadería",null,2.9,"≈2024"],["Mercadona","Tostadas sin gluten","Hacendado","Panadería","100 g",1.45,"04/2026"],["Mercadona","Picos sin gluten","Hacendado","Aperitivos","100 g",1.5,"≈2024"],["Mercadona","Crackers sin gluten con romero","Hacendado","Galletas","200 g",1.8,"≈2024"],["Mercadona","Galletas María sin gluten y sin lactosa","Hacendado","Galletas","205 g",1.55,"≈2024"],["Mercadona","Galletas cookies sin gluten y sin lactosa","Hacendado","Galletas","200 g",1.95,"≈2024"],["Mercadona","Magdalenas sin gluten","Hacendado","Bollería","210 g",2.55,"≈2024"],["Mercadona","Bizcocho de chocolate sin gluten","Hacendado","Bollería",null,2.2,"≈2024"],["Mercadona","Mantecados sin gluten","Hacendado","Bollería",null,0.22,"≈2024"],["Mercadona","Tarta de queso sin gluten","Hacendado","Repostería","180 g",1.8,"2025"],["Mercadona","Masa de hojaldre sin gluten","Hacendado","Repostería","280 g",2.8,"≈2024"],["Mercadona","Preparado panificación y repostería sin gluten","Hacendado","Harinas","820 g",2.9,"2025"],["Mercadona","Pan rallado sin gluten","Hacendado","Panadería","350 g",2.15,"≈2024"],["Mercadona","Pasta sin gluten (varios formatos)","Hacendado","Pasta",null,2.0,"≈2024"],["Mercadona","Ñoquis sin gluten","Hacendado","Pasta",null,null,null],["Mercadona","Pizza 4 quesos sin gluten y sin lactosa","Hacendado","Pizzas",null,null,null],["Mercadona","Pizza jamón y queso sin gluten y sin lactosa","Hacendado","Pizzas","420 g",3.2,"≈2024"],["Mercadona","Bases de pizza sin gluten y sin lactosa","Hacendado","Pizzas","400 g",3.8,"2025"],["Mercadona","Caprichos de jamón sin gluten","Hacendado","Congelados",null,2.85,"2025"],["Mercadona","Cereales rellenos de crema de cacao y avellana sin gluten","Hacendado","Cereales","400 g",2.25,"≈2024"],["Mercadona","Copos de avena sin gluten","Hacendado","Cereales","500 g",2.1,"2025"],["Mercadona","Salsa de soja sin gluten","Hacendado","Salsas","250 ml",2.5,"≈2024"],["Gadis","Baguette sin gluten","Schär","Panadería","175 g",2.05,"11/2026"],["Gadis","Galletas María sin gluten y sin lactosa","Gullón","Galletas","380 g",2.59,"11/2026"],["Gadis","Pastas sin gluten y sin lactosa","Gullón","Galletas","200 g",2.85,"11/2026"],["Gadis","Galletas sándwich choco sin gluten","Gullón","Galletas","225 g",2.89,"11/2026"],["Gadis","Galletas Digestive choco sin gluten","Schär","Galletas","150 g",3.65,"11/2026"],["Gadis","Copos de avena finos integrales sin gluten","Ecocesta","Cereales","500 g",3.39,"11/2026"],["Gadis","Corn Flakes sin azúcar y sin gluten","Esgir","Cereales","300 g",2.26,"11/2026"],["Gadis","Corn Flakes sin gluten","Nestlé","Cereales","375 g",3.99,"11/2026"],["Gadis","Corn Flakes sin gluten","Schär","Cereales","250 g",2.99,"11/2026"],["Froiz","Pan sin gluten congelado","Europastry","Panadería","100 g",0.89,"s/f"],["Froiz","Galletas mantequilla sin gluten","Gerblé","Galletas","175 g",2.4,"s/f"],["Froiz","Galletas Noglut Digestive cacao sin gluten","Santiveri","Galletas","200 g",2.99,"s/f"],["Froiz","Galletas Noglut Jungla","Santiveri","Galletas","100 g",1.39,"s/f"],["Froiz","Galletas Noglut Jungla Choco","Santiveri","Galletas","60 g",1.58,"s/f"],["Froiz","Galletas Noglut rellenas de cacao","Santiveri","Galletas","150 g",2.99,"s/f"],["Froiz","Galletas Noglut vainilla","Santiveri","Galletas","150 g",2.99,"s/f"],["Froiz","Pan de molde clásico sin gluten","Schär","Panadería","300 g",null,null],["Froiz","Pan de molde cereales sin gluten","Schär","Panadería","300 g",null,null],["Froiz","Pan rallado sin gluten","Schär","Panadería","300 g",null,null],["Froiz","Biscotes (pan tostado) sin gluten","Schär","Panadería","250 g",null,null],["Froiz","Harina Mix pan sin gluten","Schär","Harinas","1 kg",null,null],["Froiz","Masa de hojaldre sin gluten","Froiz","Repostería","280 g",null,null],["Froiz","Pasta spaghetti sin gluten","Gallo","Pasta","450 g",null,null],["Froiz","Pasta hélices ensaladas sin gluten","Gallo","Pasta","450 g",null,null],["Froiz","Pasta plumas sin gluten","Gallo","Pasta","450 g",null,null],["Froiz","Pasta fideo sin gluten","Gallo","Pasta","450 g",null,null],["Froiz","Pasta para lasaña y canelones sin gluten","Gallo","Pasta","250 g",null,null],["Froiz","Galletas María sin gluten","Gullón","Galletas","380 g",null,null],["Froiz","Galletas Chip chocolate sin gluten","Gullón","Galletas","130 g",null,null],["Froiz","Corn Flakes sin gluten","Nestlé","Cereales","375 g",null,null],["Froiz","Cereales rellenos de chocolate y avellanas sin gluten","Alteza","Cereales","400 g",null,null],["Alcampo","Pan de molde sin gluten","Schär","Panadería","300 g",2.19,"s/f"],["Alcampo","Pan de molde sin gluten con cereales","Schär","Panadería","300 g",2.61,"s/f"],["Alcampo","Pan de molde multigrano sin gluten","Schär","Panadería","250 g",2.67,"s/f"],["Alcampo","Pan con masa madre sin gluten","Schär","Panadería","240 g",3.53,"s/f"],["Alcampo","Pane casereccio al semi sin gluten","Schär","Panadería","250 g",4.45,"s/f"],["Alcampo","Pan de molde multicereales sin gluten","Alcampo","Panadería","300 g",2.48,"s/f"],["Alcampo","Pan de molde congelado sin gluten, sin huevo ni proteína de leche","Pancéliac","Panadería","400 g",3.3,"s/f"],["Alcampo","Barrita de pan ultracongelada sin gluten","Pancéliac","Panadería","80 g",0.96,"s/f"],["Alcampo","Pan de pita sin gluten","BFree","Panadería","220 g",3.84,"s/f"],["Alcampo","Picos sin gluten","Alcampo","Aperitivos","100 g",1.4,"s/f"],["Alcampo","Harina sin gluten","Gallo","Harinas","500 g",2.42,"s/f"],["Alcampo","Corn Flakes sin gluten","Nacional","Cereales","375 g",2.09,"s/f"],["Alcampo","Copos de maíz y arroz sin gluten","Schär","Cereales","300 g",4.7,"s/f"],["Alcampo","Cereales choco muesli sin gluten","Schär","Cereales","375 g",4.55,"s/f"],["Alcampo","Copos de avena sin gluten","Bauckhof","Cereales","475 g",3.98,"s/f"],["Alcampo","Gnocchi de patata sin gluten","Cecco","Pasta","500 g",3.87,"s/f"],["Alcampo","Empanadillas de atún sin gluten","La Santiña","Congelados","300 g",4.75,"s/f"],["Alcampo","Pan de molde sin gluten","Alcampo","Panadería","300 g",null,null],["Alcampo","Pan rallado sin gluten","Alcampo","Panadería","200 g",null,null],["Alcampo","Regañás sin gluten","Alcampo","Aperitivos","100 g",null,null],["Alcampo","Pasta spaghetti sin gluten","Alcampo","Pasta","500 g",null,null],["Alcampo","Pasta espirales sin gluten","Alcampo","Pasta","500 g",null,null],["Alcampo","Pasta plumas sin gluten","Alcampo","Pasta","500 g",null,null],["Alcampo","Galletas de mantequilla sin gluten","Alcampo","Galletas","130 g",null,null],["Alcampo","Cookies de vainilla sin gluten ni lactosa","Alcampo","Galletas","150 g",null,null],["Alcampo","Cereales rellenos de crema de cacao con avellanas sin gluten","Alcampo","Cereales","400 g",null,null]];
+const ST=[["Mercadona","--mer"],["Froiz","--fro"],["Gadis","--gad"],["Alcampo","--alc"]];
+const S={s:"Todos",q:"",c:"Todas",o:"name"};
+const esc=t=>String(t==null?"":t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const eur=n=>n.toFixed(2).replace(".",",")+" €";
+function stores(){
+  const a=[["Todos","--ink"],...ST];
+  document.getElementById("stores").innerHTML=a.map(([n,v])=>{
+    const r=n==="Todos"?D:D.filter(x=>x[0]===n);
+    const pr=r.filter(x=>x[5]!=null).length;
+    return `<button class="store" style="--c:var(${v})" data-s="${n}" aria-pressed="${S.s===n}"><b>${n}</b><span>${r.length} productos, ${pr} con precio</span></button>`}).join("");
+}
+function cats(){
+  const c=["Todas",...[...new Set(D.map(x=>x[3]))].sort()];
+  const el=document.getElementById("cat");
+  el.innerHTML=c.map(x=>`<option>${esc(x)}</option>`).join("");
+}
+function draw(){
+  const q=S.q.toLowerCase();
+  let r=D.filter(x=>(S.s==="Todos"||x[0]===S.s)&&(S.c==="Todas"||x[3]===S.c)&&(!q||(x[1]+" "+x[2]).toLowerCase().includes(q)));
+  const cmp=(a,b)=>{
+    if(S.o==="name")return a[1].localeCompare(b[1],"es");
+    if(a[5]==null&&b[5]==null)return 0; if(a[5]==null)return 1; if(b[5]==null)return -1;
+    return S.o==="asc"?a[5]-b[5]:b[5]-a[5];};
+  let h="";
+  for(const [n,v] of ST){
+    const g=r.filter(x=>x[0]===n).sort(cmp);
+    if(!g.length)continue;
+    h+=`<section class="grp" style="--c:var(${v})"><div class="gh"><h2>${n}</h2><small>${g.length} productos</small></div>`+
+    g.map(x=>`<div class="row"><div class="nm">${esc(x[1])}</div><div class="q">${esc(x[4]||"")}</div><div class="p${x[5]==null?" none":""}">${x[5]==null?"sin precio":eur(x[5])}</div><div class="d">${esc(x[6]||"")}</div><div class="meta"><span>${esc(x[2])}</span><span>${esc(x[3])}</span><span class="tag">Sin confirmar en Vigo</span>${addBtn(x)}</div></div>`).join("")+`</section>`;
+  }
+  document.getElementById("list").innerHTML=h||'<p class="empty">Ningún producto coincide. Prueba con otra búsqueda o quita el filtro de categoría.</p>';
+}
+document.getElementById("stores").addEventListener("click",e=>{const b=e.target.closest(".store");if(!b)return;S.s=b.dataset.s;stores();draw()});
+document.getElementById("q").addEventListener("input",e=>{S.q=e.target.value;draw()});
+document.getElementById("cat").addEventListener("change",e=>{S.c=e.target.value;draw()});
+document.getElementById("sort").addEventListener("change",e=>{S.o=e.target.value;draw()});
+
+const T=[["Mercadona","Rúa Pizarro, 18","36204",0],["Mercadona","Av. García Barbón, 106","36201",1],["Mercadona","Avda. Aragón, 148","36206",1],["Mercadona","Avda. Madrid, 108","36214",1],["Mercadona","Rúa Jacinto Benavente, 15","36202",1],["Mercadona","Rúa Espedrigada, 7 (Traviesas)","36210",1],["Mercadona","Avda. Florida, 108","36210",1],["Froiz","Conde de Torrecedeira, 121-123","36208",0],["Froiz","Avda. Florida, 60","36210",0],["Froiz","María Berdiales, 10","36203",0],["Froiz","Travesía de Vigo, 22","36206",0],["Froiz","Travesía de Vigo, 147","36206",0],["Froiz","Uruguay, 14","36201",0],["Froiz","Urzáiz, 183 (Mercado do Calvario)","36205",0],["Froiz","Médico José Mato, 22 (Traviesas)","36210",0],["Froiz","Mercado de Teis, Toural de Abaixo s/n","36207",1],["Gadis","Conde de Torrecedeira, 39","36208",1],["Gadis","Alcalde Gregorio Espino, 8","36205",1],["Alcampo","O Grove, 1 (hipermercado de Coia)","36209",0],["Alcampo","Avda. de Madrid, s/n (hipermercado)","36214",0],["Alcampo","C.C. Vialia, Pza. Francisco Fdez. del Riego s/n (hipermercado)","36203",0]];
+const VC=[];for(let i=36201;i<=36216;i++)VC.push(String(i));
+const VR=["36310","36312","36313","36314","36315","36316","36317","36318"];
+const VAR={Mercadona:"--mer",Froiz:"--fro",Gadis:"--gad",Alcampo:"--alc"};
+const mp=t=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(t[0]+" "+t[1]+", "+t[2]+" Vigo");
+function loc(t,cp){
+  const same=cp&&t[2]===cp;
+  return `<div class="loc" style="--c:var(${VAR[t[0]]})"><div><b>${t[0]}</b> · ${esc(t[1])}<span class="badge${same?" ok":""}">${same?"Tu código postal":"CP "+t[2]}</span>${t[3]?'<span class="badge">CP aproximado</span>':""}</div><a class="go" href="${mp(t)}" target="_blank" rel="noopener">Cómo llegar</a><small>36 ${t[2].slice(2)} Vigo</small></div>`}
+let showAll=false;
+function near(){
+  const cp=document.getElementById("cpin").value.trim(),o=document.getElementById("nres");
+  if(!cp){o.innerHTML="";return}
+  if(!/^\d{5}$/.test(cp)){o.innerHTML='<p class="msg bad">Introduce un código postal de 5 cifras.</p>';return}
+  const n=+cp,vigo=VC.includes(cp)||VR.includes(cp);
+  const r=T.map(t=>[Math.abs(n-+t[2]),t]).sort((a,b)=>a[0]-b[0]||a[1][0].localeCompare(b[1][0]));
+  const same=r.filter(x=>x[0]===0).length;
+  const list=showAll?r:r.slice(0,Math.max(6,same));
+  let h=vigo?"":'<p class="msg bad">Ese código no figura entre los de Vigo que hemos recogido. Te mostramos igualmente las tiendas con el código más parecido.</p>';
+  h+=`<p class="msg">${same?same+" tienda"+(same>1?"s":"")+" en tu código postal; el resto, ordenadas por cercanía de código.":"Ninguna tienda en tu código postal. Estas son las de códigos más cercanos."}</p>`+list.map(x=>loc(x[1],cp)).join("");
+  if(r.length>list.length)h+='<button class="more" id="more" type="button">Ver todas ('+r.length+')</button>';
+  o.innerHTML=h;
+}
+function allcp(){
+  document.getElementById("cpl").innerHTML=[...VC,...VR].map(c=>`<option value="${c}">`).join("");
+  const rows=[...VC,...VR].map(c=>{const g=T.filter(t=>t[2]===c);return `<b>${c}</b><span>${g.length?g.map(t=>t[0]+" ("+esc(t[1])+")").join("; "):"Sin tiendas de estas cadenas recogidas"}</span>`});
+  document.getElementById("cpall").innerHTML=rows.join("");
+}
+document.getElementById("cpgo").addEventListener("click",()=>{showAll=false;near()});
+document.getElementById("cpin").addEventListener("keydown",e=>{if(e.key==="Enter"){showAll=false;near()}});
+document.getElementById("nres").addEventListener("click",e=>{if(e.target.id==="more"){showAll=true;near()}});
+allcp();
+const nz=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sm=w=>w.length>3?w.replace(/(es|s)$/,""):w;
+const SW=new Set(["sin","gluten","de","con","y","el","la","los","las","un","una","para","en"]);
+const toks=t=>nz(t).split(/[^a-z0-9]+/).filter(Boolean);
+function qty(q){const m=/([\d.,]+)\s*(kg|g|ml|l)\b/i.exec(q||"");if(!m)return null;let v=parseFloat(m[1].replace(",",".")),u=m[2].toLowerCase();if(isNaN(v))return null;if(u==="g"){v/=1000;u="kg"}else if(u==="ml"){v/=1000;u="l"}return{v,u}}
+function cmp(){
+  const raw=document.getElementById("cin").value.trim(),o=document.getElementById("cres");
+  const qs=toks(raw).filter(w=>!SW.has(w)).map(sm);
+  if(!qs.length){o.innerHTML=raw?'<p class="msg">Escribe una palabra más concreta, por ejemplo «pan», «galletas» o «pasta».</p>':"";return}
+  let r=D.filter(x=>{const h=toks(x[1]+" "+x[2]+" "+x[3]).map(sm);return qs.every(q=>h.some(w=>w.startsWith(q)))}).map(x=>{const g=qty(x[4]);return{x,g,u:g&&x[5]!=null?x[5]/g.v:null}});
+  if(!r.length){o.innerHTML='<p class="msg bad">No hay productos que coincidan. Prueba con otra palabra.</p>';return}
+  const best={};r.forEach(i=>{if(i.u!=null&&(best[i.g.u]==null||i.u<best[i.g.u]))best[i.g.u]=i.u});
+  const m=document.getElementById("csort").value;
+  const key=i=>m==="u"?i.u:m==="p"?i.x[5]:(i.g?-i.g.v:null);
+  r.sort((a,b)=>{const ka=key(a),kb=key(b);if(ka==null&&kb==null)return 0;if(ka==null)return 1;if(kb==null)return -1;return ka-kb});
+  const pr=r.filter(i=>i.x[5]!=null).length;
+  o.innerHTML='<p class="msg">'+r.length+' productos similares, '+pr+' con precio. Los precios son de fechas distintas según la fuente; confirma en tienda.</p>'+r.map(i=>{const x=i.x,isb=i.u!=null&&i.u===best[i.g.u]&&r.filter(j=>j.u!=null&&j.g.u===i.g.u).length>1;return `<div class="ci" style="--c:var(${VAR[x[0]]})"><div><b>${x[0]}</b> · ${esc(x[1])}${isb?'<span class="best">Más barato por '+i.g.u+'</span>':""}</div><div class="pr">${x[5]==null?"sin precio":eur(x[5])}</div><small>${esc(x[2])} · ${esc(x[4]||"peso no indicado")}${x[6]?" · "+esc(x[6]):""}</small><div class="pk">${i.u!=null?eur(i.u)+" / "+i.g.u:""}</div>${addBtn(x)}</div>`}).join("");
+}
+document.getElementById("cin").addEventListener("input",cmp);
+document.getElementById("csort").addEventListener("change",cmp);
+
+const LV=[["Genérico","Libres de gluten por naturaleza. Revisa que la marca no indique «puede contener trazas».","--mer"],["Específico","Formulados para celíacos: deben llevar Espiga Barrada, licencia ELS o mención «sin gluten».","--fro"],["Convencional","Por su elaboración o formulación pueden entrar en contacto con gluten. Revisa siempre la etiqueta.","--gad"],["No apto","Contienen cereales con gluten o derivados.","--alc"]];
+const F=[
+["Aceites y grasas",0,"Aceites, grasas animales, mantequilla tradicional, ghee, aceite de coco"],["Aceites y grasas",2,"Aceites aromatizados, mantequillas, margarinas"],
+["Alimentos infantiles",0,"Leches de lactantes, continuación y crecimiento sin cereales"],["Alimentos infantiles",2,"Papillas y tarritos, suplementos, otros productos infantiles"],
+["Aperitivos y encurtidos",0,"Aceitunas sin aliño, encurtidos sin aromas ni especias, maíz para palomitas (grano)"],["Aperitivos y encurtidos",2,"Aceitunas y encurtidos rellenos o aliñados, cortezas, palomitas, pipas, snacks salados"],
+["Azúcares y edulcorantes",0,"Almíbar, azúcar blanco, moreno o de caña, edulcorantes, miel, siropes, stevia"],["Azúcares y edulcorantes",2,"Azúcar glas, azúcar avainillado"],
+["Bebidas alcohólicas",0,"Vinos, espumosos, anís, brandy, ginebra, ron, whisky, vodka, tequila, sangría, tinto de verano"],["Bebidas alcohólicas",2,"Bebidas combinadas, licores y cremas de licor"],["Bebidas alcohólicas",1,"Cervezas sin gluten"],["Bebidas alcohólicas",3,"Cervezas"],
+["Bebidas no alcohólicas",0,"Gaseosa, zumos, refrescos, bebidas isotónicas, infusiones en bolsa, café sin aromas, horchata natural"],["Bebidas no alcohólicas",2,"Sucedáneos de café, bebidas de chufa, licores sin alcohol, cápsulas (no de café solo), té matcha"],["Bebidas no alcohólicas",1,"Cervezas sin gluten sin alcohol"],["Bebidas no alcohólicas",3,"Cervezas sin alcohol, infusiones a granel"],
+["Cacao, chocolates y confitería",0,"Pasta de cacao y manteca de cacao"],["Cacao, chocolates y confitería",2,"Cacao puro, cacaos solubles, bombones, chocolates, crema de cacao, confitería"],
+["Cereales y pseudocereales",0,"Arroz, maíz, quinoa, amaranto, mijo, sorgo, teff, trigo sarraceno (en grano; revisa trazas)"],["Cereales y pseudocereales",1,"Avena certificada sin gluten, barritas, cereales de desayuno, galletas, pasta, pan y tortitas sin gluten"],["Cereales y pseudocereales",2,"Ñoquis, cuscús, otros cereales y pseudocereales"],["Cereales y pseudocereales",3,"Cereales de malta, trigo, espelta, cebada, centeno, triticale, avena"],
+["Embutidos y cárnicos",0,"Carne y vísceras sin cocinar, cecina, jamón cocido extra, jamón y paleta curados, panceta y lacón frescos o curados, salazones"],["Embutidos y cárnicos",2,"Albóndigas, bacon procesado, salchichas, chorizo, morcilla, salchichón, hamburguesas, mortadela, patés, productos de ave y caza con ingredientes adicionales"],
+["Especias y condimentos",0,"Especias y colorantes en rama o grano envasados, sal, vinagre de fruta, vino, sidra o arroz"],["Especias y condimentos",2,"Condimentos, especias molidas o procesadas, vinagre balsámico, pimentón, wasabi"],["Especias y condimentos",3,"Especias y condimentos a granel"],
+["Frutas y derivados",0,"Frutas frescas y cortadas, mermeladas, conservas de fruta, fruta desecada y confitada, dulce de membrillo"],["Frutas y derivados",2,"Coco rallado, frutas glaseadas, higos secos, mermeladas con especias o frutos secos, bocadillos de guayaba"],
+["Frutos secos",0,"Frutos secos crudos enteros con o sin cáscara"],["Frutos secos",2,"Barritas, cremas, fritos o tostados, en polvo o troceados"],["Frutos secos",3,"Frutos secos a granel sin cáscara"],
+["Golosinas",0,"Regaliz de palo"],["Golosinas",2,"Caramelos, chicles, gominolas, espumas dulces, otras golosinas"],["Golosinas",3,"Golosinas a granel"],
+["Harinas y derivados",0,"Harinas de frutos secos, legumbres y tubérculos"],["Harinas y derivados",1,"Harinas sin gluten, harina mix de panificación y repostería"],["Harinas y derivados",3,"Harinas, almidones y sémolas de trigo, avena (salvo certificada), cebada, centeno, triticale y espelta"],
+["Helados",0,"Helados de agua, granizados"],["Helados",2,"Tarrinas, bombones, cremas, tartas heladas"],["Helados",1,"Helados con barquillo, bizcocho, galleta, conos y sándwiches sin gluten"],["Helados",3,"Helados a granel o sin ingredientes comprobables, con barquillo, conos y sándwiches"],
+["Hortalizas, verduras y tubérculos",0,"Frescas, congeladas, cocidas o en conserva al natural, IV gama, ensaladas sin cocinar, setas"],["Hortalizas, verduras y tubérculos",2,"Cocinadas o asadas, ensaladas y ensaladillas con salsas, patatas prefritas congeladas, copos de patata"],["Hortalizas, verduras y tubérculos",1,"Empanadas, en tempura o rebozadas sin gluten"],["Hortalizas, verduras y tubérculos",3,"Empanadas, en tempura o rebozadas"],
+["Huevos",0,"Huevos frescos, deshidratados, líquidos y cocidos, clara líquida"],["Huevos",2,"Huevo hilado, huevo liofilizado"],
+["Lácteos y sustitutos",0,"Leche, cuajada, kéfir, yogures naturales, nata, quesos frescos y curados enteros o en cuña, quark, cottage"],["Lácteos y sustitutos",2,"Batidos, bebidas vegetales y de soja, yogures de sabores y líquidos, nata para cocinar, quesos de untar y rallados, sustitutos lácteos"],["Lácteos y sustitutos",3,"Yogures con cereales, leches con cereales"],
+["Legumbres",0,"Legumbres secas envasadas, legumbres en conserva al natural (revisa lentejas)"],["Legumbres",2,"Legumbres cocinadas (fabadas, cocidos), hummus"],["Legumbres",3,"Legumbres a granel"],
+["Levaduras",0,"Bicarbonato, ácido tartárico, sal de frutas, levadura fresca de panadería"],["Levaduras",2,"Levadura deshidratada, levadura química, extractos de levadura"],["Levaduras",1,"Levadura de cerveza sin gluten"],["Levaduras",3,"Levadura de cerveza"],
+["Pescados, mariscos y derivados",0,"Conservas al natural, al ajillo o en aceite, pescado y marisco fresco, congelado sin rebozar, ahumado o salado, mojama"],["Pescados, mariscos y derivados",2,"Albóndigas y hamburguesas de pescado, conservas en salsa o escabeche, paté, surimi, gulas"],["Pescados, mariscos y derivados",1,"Pescados rebozados o empanados sin gluten"],["Pescados, mariscos y derivados",3,"Pescados rebozados o empanados"],
+["Platos preparados y precocinados",2,"Platos preparados y precocinados, parrilladas y braseados congelados"],["Platos preparados y precocinados",1,"Pizzas sin gluten"],
+["Postres",2,"Postres de gelatina, tartas, flanes, natillas, arroz con leche, crema catalana, mousses"],["Postres",1,"Productos de repostería sin gluten"],
+["Preparados para postres y repostería",0,"Agua de azahar"],["Preparados para postres y repostería",2,"Aromas, fideos y cobertura de chocolate, fondant, preparados en polvo para flan, siropes, cuajada en polvo"],
+["Productos dietéticos y suplementos",0,"Jalea real, polen en gránulos, aceite de germen de trigo"],["Productos dietéticos y suplementos",2,"Complementos alimenticios, fibras vegetales, lecitina de soja, nutrición deportiva, sustitutos de comida"],["Productos dietéticos y suplementos",1,"Levadura de cerveza sin gluten"],["Productos dietéticos y suplementos",3,"Germen y salvado de trigo"],
+["Dietas vegetarianas",0,"Alga nori, wakame, cebolla china"],["Dietas vegetarianas",2,"Embutidos, hamburguesas y patés vegetales, tofu, miso, tempeh, tahini, soja texturizada"],["Dietas vegetarianas",3,"Seitán"],
+["Consumo navideño",0,"Mazapanes, turrones, peladillas"],["Consumo navideño",1,"Roscones, mantecados, panettones y polvorones sin gluten"],["Consumo navideño",3,"Roscones de Reyes, mantecadas, mantecados, panettones, polvorones"],
+["Salsas",0,"Tinta de calamar, tomate natural, mostaza de Dijón"],["Salsas",2,"Salsas preparadas: barbacoa, kétchup, mayonesa, alioli, tomate frito, boloñesa"],["Salsas",1,"Salsa de soja sin gluten (tamari)"],["Salsas",3,"Salsa de soja con gluten"],
+["Semillas",0,"Semillas en su estado natural"],["Semillas",2,"Semillas molidas o trituradas"],
+["Sopas y pastillas de caldo",2,"Pastillas de caldo, sopas, consomés y caldos, sopas deshidratadas"],
+["Gomas y espesantes",0,"Gelatina neutra en láminas, colas de pescado, algas, garrofín, goma guar, goma arábiga, agar agar, goma xantana"]];
+const FS={o:"best",c:"Todas",q:""};
+function face(){
+  const q=nz(FS.q.trim()),lv=FS.o==="best"?[0,1,2,3]:[3,2,1,0];
+  let h="";
+  for(const l of lv){
+    const g=F.filter(f=>f[1]===l&&(FS.c==="Todas"||f[0]===FS.c)&&(!q||nz(f[0]+" "+f[2]).includes(q)));
+    if(!g.length)continue;
+    h+=`<div class="fl" style="--c:var(${LV[l][2]})"><h3>${LV[l][0]}</h3><small>${LV[l][1]}</small>`+g.map(f=>`<div class="fr"><b>${esc(f[0])}</b><span>${esc(f[2])}</span></div>`).join("")+"</div>";
+  }
+  document.getElementById("fres").innerHTML=h||'<p class="empty">Ningún alimento coincide con la búsqueda.</p>';
+}
+(function(){
+  document.getElementById("fcat").innerHTML=["Todas",...[...new Set(F.map(f=>f[0]))].sort((a,b)=>a.localeCompare(b,"es"))].map(c=>`<option>${esc(c)}</option>`).join("");
+  document.getElementById("fsort").addEventListener("change",e=>{FS.o=e.target.value;face()});
+  document.getElementById("fcat").addEventListener("change",e=>{FS.c=e.target.value;face()});
+  document.getElementById("fq").addEventListener("input",e=>{FS.q=e.target.value;face()});
+  face();
+})();
+function route(){
+  const h=location.hash.slice(1),v=h==="cerca"||h==="productos"||h==="valoracion"||h==="nosotros"?h:"inicio";
+  document.body.dataset.v=v;
+  document.querySelectorAll(".sw a").forEach(a=>a.getAttribute("data-n")===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+/* Cesta y cookies */
+const CK="noglu_cookies",CS="noglu_cesta";
+let cart=[],consent=lsGet(CK)==="all",tt;
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
+function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
+const K=x=>x[0]+"|"+x[1];
+const byK=k=>D.find(x=>K(x)===k);
+function addBtn(x){const s=cart.includes(K(x));return `<button class="add" type="button" data-k="${esc(K(x))}" aria-pressed="${s}">${s?"✓ En la cesta":"+ Guardar en la cesta"}</button>`}
+if(consent){try{const a=JSON.parse(lsGet(CS)||"[]");cart=Array.isArray(a)?a.filter(k=>byK(k)):[]}catch(e){cart=[]}}
+function save(){if(consent)lsSet(CS,JSON.stringify(cart))}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,4500)}
+function sync(){
+  document.getElementById("cc").textContent=cart.length;
+  document.querySelectorAll(".add").forEach(b=>{const s=cart.includes(b.dataset.k);b.setAttribute("aria-pressed",s);b.textContent=s?"✓ En la cesta":"+ Guardar en la cesta"});
+  if(!document.getElementById("dr").hidden)drawCart();
+}
+function drawCart(){
+  const l=document.getElementById("cl"),f=document.getElementById("cf");
+  if(!cart.length){l.innerHTML='<p class="empty">Tu cesta está vacía. Pulsa «Guardar en la cesta» en los productos que quieras guardar.</p>';f.innerHTML="";return}
+  const xs=cart.map(byK).filter(Boolean);
+  const tot=xs.reduce((s,x)=>s+(x[5]||0),0),sp=xs.filter(x=>x[5]==null).length;
+  l.innerHTML=xs.map(x=>`<div class="cg" style="--c:var(${VAR[x[0]]})"><div><b>${x[0]}</b> · ${esc(x[1])}</div><div class="pr">${x[5]==null?"sin precio":eur(x[5])}</div><small>${esc(x[2])}${x[4]?" · "+esc(x[4]):""}</small><button class="rm" type="button" data-k="${esc(K(x))}">Quitar</button></div>`).join("");
+  f.innerHTML=`<div class="tot"><span>Total orientativo</span><span>${eur(tot)}</span></div>`+(sp?`<p class="msg">${sp} producto${sp>1?"s":""} sin precio no se suma${sp>1?"n":""}.</p>`:"")+'<button class="clr" id="clr" type="button">Vaciar cesta</button>';
+}
+function openCart(){
+  if(!consent){showBanner();toast("Para usar la cesta necesitas aceptar las cookies.");return}
+  drawCart();document.getElementById("dr").hidden=false;document.getElementById("sh").hidden=false;document.getElementById("drx").focus();
+}
+function closeCart(){document.getElementById("dr").hidden=true;document.getElementById("sh").hidden=true;document.getElementById("cartbtn").focus()}
+function showBanner(){document.getElementById("ck").hidden=false}
+function hideBanner(){document.getElementById("ck").hidden=true}
+function accept(){consent=true;lsSet(CK,"all");save();hideBanner();toast("Cookies aceptadas. Ya puedes guardar productos en la cesta.")}
+function reject(){consent=false;cart=[];lsDel(CK);lsDel(CS);hideBanner();sync();toast("Has rechazado las cookies. No se guardará nada y no podrás usar la cesta.")}
+function toggle(k){
+  if(!consent){showBanner();toast("No puedes guardar productos sin aceptar las cookies.");return}
+  const i=cart.indexOf(k);i<0?cart.push(k):cart.splice(i,1);save();sync();
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest(".add");if(a){toggle(a.dataset.k);return}
+  const r=e.target.closest(".rm");if(r){toggle(r.dataset.k);return}
+  if(e.target.id==="clr"){cart=[];save();sync()}
+});
+document.getElementById("cartbtn").addEventListener("click",openCart);
+document.getElementById("drx").addEventListener("click",closeCart);
+document.getElementById("sh").addEventListener("click",closeCart);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!document.getElementById("dr").hidden)closeCart()});
+document.getElementById("ckya").addEventListener("click",accept);
+document.getElementById("ckno").addEventListener("click",reject);
+document.getElementById("ckset").addEventListener("click",showBanner);
+if(lsGet(CK)!=="all")showBanner();
+sync();
+
+
+stores();cats();draw();
+
+/* App instalable */
+let dip;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dip=e;document.getElementById("inst").hidden=false});
+document.getElementById("inst").addEventListener("click",async()=>{if(!dip)return;dip.prompt();try{await dip.userChoice}catch(e){}dip=null;document.getElementById("inst").hidden=true});
+window.addEventListener("appinstalled",()=>{document.getElementById("inst").hidden=true});
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!navigator.standalone&&!matchMedia("(display-mode: standalone)").matches)document.getElementById("ioshint").hidden=false;
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
